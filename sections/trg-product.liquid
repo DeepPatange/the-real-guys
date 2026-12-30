@@ -71,12 +71,14 @@
 {%- endif -%}
 <fieldset class="ops dk"><legend class="lb">Buy more, give more</legend><div class="deal"><label><input type="radio" name="quantity" value="1" checked><span><b>1</b><em>jersey</em></span></label><label><input type="radio" name="quantity" value="2"><span><b>2</b><em>{{ settings.trg_off2 }}% off</em></span></label><label><input type="radio" name="quantity" value="3"><span><b>3</b><em>{{ settings.trg_off3 }}% off</em></span></label><label><input type="radio" name="quantity" value="4"><span><b>4</b><em>{{ settings.trg_off4 }}% off</em></span></label></div><p class="hint">{{ section.settings.deal | escape }}</p></fieldset>
 <button class="btn add2" name="add"{% unless product.available %} disabled{% endunless %}>{% if product.available %}<span data-lbl>Add to basket</span><span data-sum>{{ v.price | money }}</span>{% else %}Sold out{% endif %}</button><p class="msg" role="alert"></p>
-<p class="un ph">{% render 'trg-icon', name: 'truck' %}<span data-ship data-one="{{ section.settings.ship1 | escape }}" data-two="{{ section.settings.ship2 | escape }}">{{ section.settings.ship1 | escape }}</span>{% render 'trg-icon', name: 'back' %}<span>30-day returns</span></p>
+<a class="gv ph" href="{{ section.settings.gives }}"><b>£{{ total }}</b> donated so far<span>{% render 'trg-goal', part: 'pct' %}% of goal</span>{% render 'trg-goal' %}</a>
+{%- assign ship1 = section.settings.ship1 | replace: '[off]', settings.trg_off2 -%}
+<p class="un ph">{% render 'trg-icon', name: 'truck' %}<span data-ship data-one="{{ ship1 | escape }}" data-two="{{ section.settings.ship2 | escape }}">{{ ship1 | escape }}</span>{% render 'trg-icon', name: 'back' %}<span>30-day returns</span></p>
 {%- if id != blank and product.available -%}{%- capture ox -%}{% render 'trg-kit', product: all_products[other] %}{%- endcapture -%}{%- assign ox = ox | strip | split: '|' -%}<div class="ad2 ph" data-offer><span class="th">{%- render 'trg-media', asset: ox[0], alt: '', sizes: '60px' -%}</span><p><b>Add a second jersey</b><span>{{ settings.trg_off2 }}% off both and free delivery</span></p><button type="button" class="btn">Add</button></div>{%- endif -%}
 {%- if section.settings.express and product.available -%}<div class="fast"{% unless picked or product.has_only_default_variant %} hidden{% endunless %}>{{ form | payment_button }}</div>{%- endif -%}
 {%- endform -%}
 <ul class="sure dk"><li>{% render 'trg-icon', name: 'heart' %}100% of profits donated</li><li>{% render 'trg-icon', name: 'globe' %}Duties paid: GCC, EU and USA</li><li>{% render 'trg-icon', name: 'back' %}30-day returns and exchanges</li><li>{% render 'trg-icon', name: 'lock' %}Secure checkout</li></ul>
-<a class="gives" href="{{ section.settings.gives }}"><p><b>£{{ total }}</b> donated so far<span class="ph pct">{% render 'trg-goal', part: 'pct' %}%</span></p>{% render 'trg-goal' %}</a>
+<a class="gives dk" href="{{ section.settings.gives }}"><p><b>£{{ total }}</b> donated so far</p>{% render 'trg-goal' %}</a>
 <div class="accs">
 {%- for block in section.blocks -%}
   {%- if block.type == '@app' -%}{% render block %}{%- continue -%}{%- endif -%}
@@ -145,8 +147,8 @@
     {
       "type": "text",
       "id": "ship1",
-      "label": "Phone: delivery line, one jersey",
-      "default": "Free delivery on 2 or more"
+      "label": "Phone: delivery line, one jersey ([off] shows the discount)",
+      "default": "[off]% off and free delivery on 2"
     },
     {
       "type": "text",

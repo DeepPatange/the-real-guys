@@ -438,3 +438,12 @@ footer .c{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}footer .c
 }
 /* hero: the two walls run into each other with a soft, even join */
 @media(min-width:1101px){.shot:nth-of-type(2){margin-left:-76px;-webkit-mask:linear-gradient(90deg,#0000,#0003 20%,#000c 80%,#000) 0/76px 100% no-repeat,linear-gradient(#000 0 0) 76px 0 no-repeat;mask:linear-gradient(90deg,#0000,#0003 20%,#000c 80%,#000) 0/76px 100% no-repeat,linear-gradient(#000 0 0) 76px 0 no-repeat}}
+
+/* phone jersey page: donation total sits straight under Add to basket, inside the first screen */
+@media(max-width:720px){
+.onpdp .gal figure,.onpdp .gal .w2,.onpdp .gal .wd{height:190px}
+.onpdp .buyc{padding-top:6px}
+.onpdp .gv{display:block;margin-top:8px;padding:8px 12px 9px;border-radius:5px;background:var(--gold);color:var(--ink);font-size:15px;font-weight:500;line-height:20px;letter-spacing:-.01em}
+.gv b{font-weight:600;font-size:18px;letter-spacing:-.02em}.gv span{float:right;font-weight:600}
+.gv .track i{display:block;height:6px;margin-top:5px;border-radius:2px;background:linear-gradient(var(--ink) 0 0) 0/var(--p) 100% no-repeat #0000002b}.gv .tg{display:none}
+}
