@@ -1,0 +1,58 @@
+{%- comment -%} Shown on phones only, on jersey pages {%- endcomment -%}
+{%- capture kit -%}{% render 'trg-kit', product: product %}{%- endcapture -%}{%- assign k = kit | strip | split: '|' -%}{%- assign id = k[0] -%}
+{%- liquid
+  if id == 'kid'
+    assign h = section.settings.h_adult
+    assign sub = 'Sizes XS–3XL'
+    assign p = all_products['palestine-football-jersey-black-half-sleeve']
+    assign link = section.settings.shop
+    assign btn = 'Shop adults'
+    assign one = 'bss'
+    assign two = 'wss'
+  else
+    assign h = section.settings.h_kids
+    assign sub = 'Ages 5 to 12'
+    assign p = all_products['kids-palestine-football-jersey-black']
+    assign link = p.url
+    assign btn = 'Shop kids'
+    assign one = 'kid'
+    assign two = 'bss'
+  endif
+-%}
+<section class="ph other" data-look="red"><h2>{{ h | escape }}</h2><p>{{ sub }}. {{ p.price | money }}</p><a class="btn w" href="{{ link }}">{{ btn }}</a><div class="pic2 {{ one }}">{%- render 'trg-media', asset: two, alt: '', sizes: '55vw' -%}{%- render 'trg-media', asset: one, alt: '', sizes: '55vw' -%}</div></section>
+
+{% schema %}
+{
+  "name": "TRG phone: kids or adults",
+  "settings": [
+    {
+      "type": "text",
+      "id": "h_kids",
+      "label": "Heading",
+      "default": "Kids’ jerseys"
+    },
+    {
+      "type": "text",
+      "id": "h_adult",
+      "label": "Heading on the kids’ page",
+      "default": "Adult jerseys"
+    },
+    {
+      "type": "url",
+      "id": "shop",
+      "label": "Adults link"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "TRG phone: kids or adults"
+    }
+  ]
+}
+{% endschema %}

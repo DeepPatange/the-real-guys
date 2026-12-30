@@ -1,0 +1,27 @@
+{%- paginate blog.articles by 24 -%}
+<section class="blog" data-look="ink"><div class="wrap phead">{% render 'trg-crumb', here: 'Blog' %}<h1>{{ section.settings.heading | escape }}</h1>{{ section.settings.text }}</div><div class="wrap posts">{%- for a in blog.articles -%}{%- assign load = 'lazy' -%}{%- if forloop.first -%}{%- assign load = 'eager' -%}{%- endif -%}<article><a href="{{ a.url }}"><span class="bnr"{% if a.image %} style="--bg:url('{{ a.image | image_url: width: 80 }}')"{% endif %}>{%- render 'trg-media', image: a.image, alt: a.image.alt, load: load, sizes: '(max-width: 720px) 92vw, 50vw' -%}</span><h2>{{ a.title | escape }}</h2></a><p>{{ a.excerpt_or_content | strip_html | truncatewords: 30 }}</p><time datetime="{{ a.published_at | date: '%Y-%m-%d' }}">{{ a.published_at | date: '%B %-d, %Y' }}</time></article>{%- endfor -%}</div>{%- render 'trg-pages', paginate: paginate -%}</section>
+{%- endpaginate -%}
+
+{% schema %}
+{
+  "name": "TRG blog",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Page heading",
+      "default": "Palestine Stories & Impact"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "blog"
+    ]
+  }
+}
+{% endschema %}

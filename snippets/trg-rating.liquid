@@ -1,0 +1,6 @@
+{%- comment -%} Judge.me's own shop rating, with Theme settings > TRG as the fallback. part: 'score' or 'count' {%- endcomment -%}
+{%- if part == 'count' -%}
+  {{- shop.metafields.judgeme.all_reviews_count.value | default: shop.metafields.judgeme.all_reviews_count | default: settings.trg_reviews -}}
+{%- else -%}
+  {{- shop.metafields.judgeme.all_reviews_rating.value | default: shop.metafields.judgeme.all_reviews_rating | default: settings.trg_rating -}}
+{%- endif -%}

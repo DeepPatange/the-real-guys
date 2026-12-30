@@ -1,0 +1,18 @@
+{
+  "sections": {
+    "contact": {
+      "type": "trg-contact",
+      "settings": {
+        "heading": "Get in Touch",
+        "lead": "Got a question about your order, our jerseys, or the cause?",
+        "text": "<p>We read every message personally and aim to get back to you as quickly as possible. Use the email below or fill in the contact form.</p>",
+        "email": "enquiries@therealguys.com",
+        "text2": "<p>Questions about sizing, delivery or returns are often answered in our <a href=\"/pages/faqs\">FAQs</a>.</p>",
+        "form_heading": "Send us a message"
+      }
+    }
+  },
+  "order": [
+    "contact"
+  ]
+}

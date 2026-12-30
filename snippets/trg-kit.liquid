@@ -1,0 +1,12 @@
+{%- comment -%}
+  Short name, sleeve and filter tags for each jersey, as id|name|cut|tags.
+  A new jersey that is not listed here still works: it uses its own title and photos.
+{%- endcomment -%}
+{%- case product.handle -%}
+  {%- when 'palestine-football-jersey-black-half-sleeve' -%}bss|Black|Short sleeve|black short
+  {%- when 'palestine-t-shirt-white-half-sleeve' -%}wss|White|Short sleeve|white short
+  {%- when 'palestine-charity-t-shirt-football-black-full-sleeve' -%}bls|Black|Long sleeve|black long
+  {%- when 'palestine-t-shirt-white-full-sleeve' -%}wls|White|Long sleeve|white long
+  {%- when 'kids-palestine-football-jersey-black' -%}kid|Kids’ black|Ages 5 to 12|kids
+  {%- else -%}|{{ product.title | escape }}||
+{%- endcase -%}

@@ -1,0 +1,31 @@
+<section class="wrap appr" id="reviews" data-look="ink"><h2>{{ section.settings.heading | escape }}</h2><div class="rvbox">{%- for block in section.blocks -%}{% render block %}{%- endfor -%}</div><button type="button" class="btn rvmore" hidden>Show all reviews</button></section>
+
+{% schema %}
+{
+  "name": "TRG reviews app",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "What customers say"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "@app"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "TRG reviews app"
+    }
+  ]
+}
+{% endschema %}

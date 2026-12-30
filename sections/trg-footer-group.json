@@ -1,0 +1,146 @@
+{
+  "name": "Footer",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "trg-footer",
+      "blocks": {
+        "link_1": {
+          "type": "link",
+          "settings": {
+            "text": "Shop",
+            "link": "/collections/palestine-charity-jerseys",
+            "column": "1"
+          }
+        },
+        "link_2": {
+          "type": "link",
+          "settings": {
+            "text": "Our story",
+            "link": "/pages/our-story",
+            "column": "1"
+          }
+        },
+        "link_3": {
+          "type": "link",
+          "settings": {
+            "text": "Impact",
+            "link": "/pages/impact",
+            "column": "1"
+          }
+        },
+        "link_4": {
+          "type": "link",
+          "settings": {
+            "text": "Charity commitment",
+            "link": "/pages/charity-commitment",
+            "column": "1"
+          }
+        },
+        "link_5": {
+          "type": "link",
+          "settings": {
+            "text": "Cinema for Gaza",
+            "link": "/pages/cinema-for-gaza",
+            "column": "1"
+          }
+        },
+        "link_6": {
+          "type": "link",
+          "settings": {
+            "text": "FAQs",
+            "link": "/pages/faqs",
+            "column": "1"
+          }
+        },
+        "link_7": {
+          "type": "link",
+          "settings": {
+            "text": "Blog",
+            "link": "/blogs/news",
+            "column": "1"
+          }
+        },
+        "link_8": {
+          "type": "link",
+          "settings": {
+            "text": "Contact",
+            "link": "/pages/contact",
+            "column": "1"
+          }
+        },
+        "link_9": {
+          "type": "link",
+          "settings": {
+            "text": "Shipping",
+            "link": "/policies/shipping-policy",
+            "column": "2"
+          }
+        },
+        "link_10": {
+          "type": "link",
+          "settings": {
+            "text": "Refunds",
+            "link": "/policies/refund-policy",
+            "column": "2"
+          }
+        },
+        "link_11": {
+          "type": "link",
+          "settings": {
+            "text": "Privacy",
+            "link": "/policies/privacy-policy",
+            "column": "2"
+          }
+        },
+        "link_12": {
+          "type": "link",
+          "settings": {
+            "text": "Terms",
+            "link": "/policies/terms-of-service",
+            "column": "2"
+          }
+        },
+        "link_13": {
+          "type": "link",
+          "settings": {
+            "text": "Privacy choices",
+            "link": "/pages/data-sharing-opt-out",
+            "column": "2"
+          }
+        },
+        "link_14": {
+          "type": "link",
+          "settings": {
+            "text": "Instagram",
+            "link": "https://www.instagram.com/therealestguys/",
+            "column": "2"
+          }
+        }
+      },
+      "block_order": [
+        "link_1",
+        "link_2",
+        "link_3",
+        "link_4",
+        "link_5",
+        "link_6",
+        "link_7",
+        "link_8",
+        "link_9",
+        "link_10",
+        "link_11",
+        "link_12",
+        "link_13",
+        "link_14"
+      ],
+      "settings": {
+        "heading": "Hear where the money goes",
+        "text": "New jerseys, donation milestones and updates from the ground."
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

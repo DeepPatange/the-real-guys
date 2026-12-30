@@ -1,0 +1,73 @@
+<section class="pride" data-look="glass"><div class="reel">{%- for block in section.blocks -%}{%- render 'trg-media', video: block.settings.video, clip: block.settings.clip, alt: '' -%}{%- endfor -%}</div><p><em>{{ section.settings.a1 | escape }}</em> {{ section.settings.b1 | escape }}<br><em>{{ section.settings.a2 | escape }}</em> {{ section.settings.b2 | escape }}</p><a class="btn w" href="{{ section.settings.link }}">{{ section.settings.link_text | escape }}</a></section>
+
+{% schema %}
+{
+  "name": "TRG statement film",
+  "settings": [
+    {
+      "type": "text",
+      "id": "a1",
+      "label": "Line 1, italic",
+      "default": "your"
+    },
+    {
+      "type": "text",
+      "id": "b1",
+      "label": "Line 1",
+      "default": "jersey"
+    },
+    {
+      "type": "text",
+      "id": "a2",
+      "label": "Line 2, italic",
+      "default": "their"
+    },
+    {
+      "type": "text",
+      "id": "b2",
+      "label": "Line 2",
+      "default": "relief"
+    },
+    {
+      "type": "text",
+      "id": "link_text",
+      "label": "Link text"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "clip",
+      "name": "Clip",
+      "settings": [
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Silent clip"
+        },
+        {
+          "type": "text",
+          "id": "clip",
+          "label": "Theme clip name"
+        }
+      ],
+      "limit": 3
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "TRG statement film"
+    }
+  ]
+}
+{% endschema %}

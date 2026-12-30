@@ -1,0 +1,1 @@
+<a class="photo{% if block.settings.wide %} w{% endif %}" href="{{ block.settings.product.url }}" {{ block.shopify_attributes }}>{%- render 'trg-media', image: block.settings.image, asset: block.settings.asset, alt: block.settings.alt, sizes: '(max-width: 720px) 100vw, 50vw' -%}<span>{{ block.settings.text | escape }}</span></a>

@@ -1,0 +1,155 @@
+{%- assign caps = false -%}
+<section class="wear" data-look="ink"><div class="wrap top"><h2>{{ section.settings.heading | escape }}</h2><div class="tools">{%- if section.settings.link != blank and section.settings.link_text != blank -%}<a class="ln" href="{{ section.settings.link }}">{{ section.settings.link_text | escape }}</a>{%- endif -%}{% render 'trg-hold' %}</div></div>{%- for r in (1..2) -%}
+    {%- capture tiles -%}{%- for block in section.blocks -%}{%- assign rn = r | append: '' -%}{%- if block.settings.row == rn -%}{%- render 'trg-item', block: block, cap: caps -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+    {%- if tiles != blank -%}<div class="mq ig" data-dir="{% if r == 1 %}1{% else %}-1{% endif %}" tabindex="0" role="region" aria-label="{{ section.settings.label | escape }}{% if r == 2 %}, more{% endif %}"><div class="tr">{{ tiles }}</div></div>{%- endif -%}
+  {%- endfor -%}</section>
+
+{% schema %}
+{
+  "name": "TRG customer posts",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Out in the world"
+    },
+    {
+      "type": "text",
+      "id": "link_text",
+      "label": "Link text"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link"
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Name for screen readers",
+      "default": "Customer posts from Instagram"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Post",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Photo",
+          "info": "Leave empty to use the photo that ships with the theme."
+        },
+        {
+          "type": "text",
+          "id": "asset",
+          "label": "Theme photo name",
+          "info": "Built-in photo, used when no photo is picked."
+        },
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Silent clip"
+        },
+        {
+          "type": "text",
+          "id": "clip",
+          "label": "Theme clip name"
+        },
+        {
+          "type": "video",
+          "id": "film",
+          "label": "Film with sound"
+        },
+        {
+          "type": "text",
+          "id": "film_asset",
+          "label": "Theme film name"
+        },
+        {
+          "type": "text",
+          "id": "film_length",
+          "label": "Film length, such as 0:37"
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Describe the photo"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Caption, bold"
+        },
+        {
+          "type": "text",
+          "id": "place",
+          "label": "Caption, place and date"
+        },
+        {
+          "type": "select",
+          "id": "shape",
+          "label": "Shape",
+          "default": "",
+          "options": [
+            {
+              "value": "",
+              "label": "Landscape"
+            },
+            {
+              "value": "wide",
+              "label": "Wide"
+            },
+            {
+              "value": "sq",
+              "label": "Square"
+            },
+            {
+              "value": "st",
+              "label": "Story, tall"
+            },
+            {
+              "value": "crt",
+              "label": "Clip, tall"
+            },
+            {
+              "value": "ph",
+              "label": "Portrait or landscape photo"
+            }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "row",
+          "label": "Row",
+          "default": "1",
+          "options": [
+            {
+              "value": "1",
+              "label": "First"
+            },
+            {
+              "value": "2",
+              "label": "Second"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "max_blocks": 50,
+  "presets": [
+    {
+      "name": "TRG customer posts"
+    }
+  ]
+}
+{% endschema %}

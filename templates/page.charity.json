@@ -1,0 +1,404 @@
+{
+  "sections": {
+    "open": {
+      "type": "trg-split",
+      "settings": {
+        "style": "",
+        "heading": "Our Commitment",
+        "lead": "Charity is not a feature of The Real Guys. It is our foundation.",
+        "text": "<p>Every Palestine jersey helps fund humanitarian aid for families in Palestine, including food, clean water, medical support, and emergency relief.</p><p>We donate 100% of profits to humanitarian aid in Palestine through trusted charities. Not as a campaign, not as a limited promise, but as a core principle. Transparency, accountability, and real impact sit at the heart of everything we do.</p>",
+        "asset": "g-nov-2",
+        "alt": "A volunteer smiling as he serves a hot meal in South Gaza",
+        "caption": "Soup kitchen, South Gaza, November 2025"
+      }
+    },
+    "charities": {
+      "type": "trg-charities",
+      "blocks": {
+        "charity_1": {
+          "type": "charity",
+          "settings": {
+            "image": "shopify://shop_images/TRG-MAP-Medical-Aid.webp",
+            "alt": "Medical Aid for Palestinians staff in a hospital",
+            "heading": "Medical Aid for Palestinians (MAP)",
+            "text": "<p>A UK charity delivering life-saving medical assistance directly on the ground in Gaza, the West Bank, and Lebanon. With over 40 years of experience, MAP works to ensure that people caught in conflict have access to the healthcare they desperately need.</p>",
+            "link_text": "map.org.uk",
+            "link": "https://www.map.org.uk/"
+          }
+        },
+        "charity_2": {
+          "type": "charity",
+          "settings": {
+            "asset": "g-med-1",
+            "alt": "An Al-Qulub Trust volunteer beside medical kits",
+            "heading": "Al-Qulub Trust (AQT)",
+            "text": "<p>Delivers essential humanitarian relief to communities in urgent need, including food parcels, clean drinking water, hygiene kits, medical supplies, and emergency support for families facing crisis.</p>",
+            "link_text": "alqulubtrust.org",
+            "link": "https://alqulubtrust.org/"
+          }
+        }
+      },
+      "block_order": [
+        "charity_1",
+        "charity_2"
+      ],
+      "settings": {
+        "heading": "The Charities We Support",
+        "note": "<p>Both organisations are registered with the <a href=\"https://www.gov.uk/government/organisations/charity-commission\">UK Charity Commission</a>. Every charity we donate to is carefully vetted to ensure your contribution reaches those who need it most.</p>"
+      }
+    },
+    "aid": {
+      "type": "trg-aid",
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/aid12.webp",
+            "film_asset": "f-formula",
+            "film_length": "0:37",
+            "title": "Baby formula",
+            "place": "North Gaza, September 2025",
+            "shape": "sq",
+            "row": "1"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jul-1",
+            "alt": "A volunteer beside water tanks under a TRG and Al-Qulub Trust banner",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "asset": "g-oct-3",
+            "alt": "A baker pulling flatbread from the oven",
+            "title": "Bread",
+            "place": "Khan Yunis, October 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "asset": "g-nov-2",
+            "alt": "A volunteer smiling as he serves a hot meal",
+            "title": "Soup kitchen",
+            "place": "South Gaza, November 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_5": {
+          "type": "item",
+          "settings": {
+            "asset": "g-med-1",
+            "alt": "A volunteer beside rows of red medical kits",
+            "title": "Medical relief",
+            "place": "Gaza, 2026",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_6": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jul-4",
+            "alt": "A boy carrying a full water container on his shoulder",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_7": {
+          "type": "item",
+          "settings": {
+            "clip": "v-walk",
+            "alt": "People carrying water between tents",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "wide",
+            "row": "1"
+          }
+        },
+        "item_8": {
+          "type": "item",
+          "settings": {
+            "asset": "g-dec-2",
+            "alt": "People gathering round a water truck",
+            "title": "Clean water",
+            "place": "Gaza, December 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_9": {
+          "type": "item",
+          "settings": {
+            "asset": "g-oct-4",
+            "alt": "A girl smiling with bags of bread",
+            "title": "Bread",
+            "place": "Khan Yunis, October 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_10": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jan-4",
+            "alt": "A family receiving a new tent",
+            "title": "Emergency response",
+            "place": "Gaza, January 2026",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_11": {
+          "type": "item",
+          "settings": {
+            "clip": "v-fill",
+            "alt": "Clean water filling a tank",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "wide",
+            "row": "1"
+          }
+        },
+        "item_12": {
+          "type": "item",
+          "settings": {
+            "clip": "v-pour",
+            "alt": "Water pouring into a bucket",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "wide",
+            "row": "2"
+          }
+        },
+        "item_13": {
+          "type": "item",
+          "settings": {
+            "asset": "g-oct-1",
+            "alt": "Two volunteers shaping dough",
+            "title": "Bread",
+            "place": "Khan Yunis, October 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_14": {
+          "type": "item",
+          "settings": {
+            "asset": "g-med-4",
+            "alt": "Bandages and supplies inside an open kit",
+            "title": "Medical relief",
+            "place": "Gaza, 2026",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_15": {
+          "type": "item",
+          "settings": {
+            "asset": "g-nov-1",
+            "alt": "Steaming pots behind bags of food",
+            "title": "Soup kitchen",
+            "place": "South Gaza, November 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_16": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jul-6",
+            "alt": "Families filling containers at a water truck",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_17": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/aid3.webp",
+            "film_asset": "f-eid",
+            "film_length": "0:55",
+            "title": "Eid fun day",
+            "place": "Gaza",
+            "shape": "sq",
+            "row": "2"
+          }
+        },
+        "item_18": {
+          "type": "item",
+          "settings": {
+            "asset": "g-dec-3",
+            "alt": "Hoses running from water tanks on a truck",
+            "title": "Clean water",
+            "place": "Gaza, December 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_19": {
+          "type": "item",
+          "settings": {
+            "asset": "g-oct-2",
+            "alt": "Bags of bread stacked for delivery",
+            "title": "Bread",
+            "place": "Khan Yunis, October 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_20": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jan-2",
+            "alt": "Packs of winter clothes and shoes",
+            "title": "Emergency response",
+            "place": "Gaza, January 2026",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_21": {
+          "type": "item",
+          "settings": {
+            "clip": "v-buckets",
+            "alt": "Buckets being filled with clean water",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "wide",
+            "row": "2"
+          }
+        },
+        "item_22": {
+          "type": "item",
+          "settings": {
+            "asset": "g-nov-3",
+            "alt": "Volunteers filling bowls for a queue of people",
+            "title": "Soup kitchen",
+            "place": "South Gaza, November 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_23": {
+          "type": "item",
+          "settings": {
+            "asset": "g-med-5",
+            "alt": "Medical kits loaded into a car",
+            "title": "Medical relief",
+            "place": "Gaza, 2026",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_24": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jul-3",
+            "alt": "Hands filling a jerrycan",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_25": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jan-3",
+            "alt": "Emergency vouchers being handed over",
+            "title": "Emergency response",
+            "place": "Gaza, January 2026",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_26": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/aid9.webp",
+            "alt": "A mother holding her baby and a tin of formula",
+            "title": "Baby formula",
+            "place": "North Gaza, September 2025",
+            "shape": "sq",
+            "row": "2"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_17",
+        "item_18",
+        "item_19",
+        "item_20",
+        "item_21",
+        "item_22",
+        "item_23",
+        "item_24",
+        "item_25",
+        "item_26"
+      ],
+      "settings": {
+        "total": false,
+        "heading": "Every jersey helps fund real aid",
+        "label": "Aid delivered, photos and films",
+        "link_text": "See where it went",
+        "link": "/pages/impact"
+      }
+    },
+    "how": {
+      "type": "trg-text",
+      "settings": {
+        "heading": "How We Maximise Impact",
+        "text": "<p>Most of our day-to-day operations are carried out by dedicated volunteers who believe in the mission of The Real Guys. From packing and fulfilling orders to customer care and content creation, their contribution keeps costs low and ensures more goes where it matters.</p><p>When specialist skills are needed, we work with experienced professionals, always with a focus on efficiency and responsibility. Every decision is made with the same goal: maximum impact for the people we serve.</p>",
+        "style": "chap",
+        "lead": false
+      }
+    },
+    "band": {
+      "type": "trg-band",
+      "settings": {
+        "heading": "Your purchase has power",
+        "text": "<p>Profits from every purchase help fund humanitarian aid for families in Palestine, including food, clean water, medical support, and emergency relief.</p>",
+        "link_text": "Shop jerseys",
+        "link": "/collections/palestine-charity-jerseys"
+      }
+    }
+  },
+  "order": [
+    "open",
+    "charities",
+    "aid",
+    "how",
+    "band"
+  ]
+}

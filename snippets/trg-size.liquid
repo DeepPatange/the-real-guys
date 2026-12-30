@@ -1,0 +1,2 @@
+{%- comment -%} "5-6 years" becomes "5–6" {%- endcomment -%}
+{{- variant.option1 | default: variant.title | replace: '-', '–' | remove: ' years' | escape -}}

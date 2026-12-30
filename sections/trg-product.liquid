@@ -1,0 +1,205 @@
+{%- capture kit -%}{% render 'trg-kit', product: product %}{%- endcapture -%}
+{%- capture total -%}{% render 'trg-total' %}{%- endcapture -%}
+{%- liquid
+  assign k = kit | strip | split: '|'
+  assign id = k[0]
+  assign v = product.selected_or_first_available_variant
+  assign picked = product.selected_variant
+  case id
+    when 'bss'
+      assign colour = 'palestine-t-shirt-white-half-sleeve'
+      assign sleeve = 'palestine-charity-t-shirt-football-black-full-sleeve'
+    when 'wss'
+      assign colour = 'palestine-football-jersey-black-half-sleeve'
+      assign sleeve = 'palestine-t-shirt-white-full-sleeve'
+    when 'bls'
+      assign colour = 'palestine-t-shirt-white-full-sleeve'
+      assign sleeve = 'palestine-football-jersey-black-half-sleeve'
+    when 'wls'
+      assign colour = 'palestine-charity-t-shirt-football-black-full-sleeve'
+      assign sleeve = 'palestine-t-shirt-white-half-sleeve'
+  endcase
+  assign rating = product.metafields.reviews.rating.value.rating
+  assign count = product.metafields.reviews.rating_count.value
+-%}
+<div class="pdp" data-look="paper"><div class="galw"><div class="gal" tabindex="0" role="region" aria-label="Photos of the jersey">{%- render 'trg-gallery', product: product, id: id, built_in: section.settings.built_in -%}</div><span class="shotn" aria-hidden="true"></span></div>
+<div class="buyc"><div class="stick">{%- capture here -%}{{ k[1] }}{% if k[2] != blank and id != 'kid' %}, {{ k[2] | downcase }}{% endif %}{%- endcapture -%}{%- render 'trg-crumb', t1: 'Shop', u1: section.settings.shop, here: here -%}
+{%- liquid
+  assign sep = ' – '
+  unless product.title contains sep
+    assign sep = ' - '
+  endunless
+  assign bits = product.title | split: sep
+-%}<div class="hdl{% if bits[0].size > 26 %} long{% endif %}"><h1>{{ bits[0] | escape }}{% if bits.size > 1 %}<span class="tail">{{ sep }}{{ product.title | remove_first: bits[0] | remove_first: sep | escape }}</span>{% endif %}</h1><a class="rt" href="#reviews"><span class="dk">{% render 'trg-icon', name: 'star' %}</span><span class="ph five">{% for i in (1..5) %}{% render 'trg-icon', name: 'star' %}{% endfor %}</span><b>{% if rating %}{{ rating }}{% else %}{% render 'trg-rating', part: 'score' %}{% endif %}</b><span class="dk"> from {% if count %}{{ count }}{% else %}{% render 'trg-rating', part: 'count' %}{% endif %} reviews</span><span class="ph">({% if count %}{{ count }}{% else %}{% render 'trg-rating', part: 'count' %}{% endif %})</span></a>
+<p class="pr"><b>{{ v.price | money }}</b>{% if v.compare_at_price > v.price %} <s>{{ v.compare_at_price | money }}</s>{% endif %}{% if cart.taxes_included %}<span>Tax included</span>{% endif %}</p><a class="pl ph" href="#goes">100% of profits donated</a></div>
+{%- form 'product', product, class: 'buy', id: 'buy', data-price: v.price -%}
+<input type="hidden" name="id" value="{{ picked.id | default: v.id }}">
+{%- liquid
+  assign set = 'palestine-football-jersey-black-half-sleeve,palestine-t-shirt-white-half-sleeve,palestine-charity-t-shirt-football-black-full-sleeve,palestine-t-shirt-white-full-sleeve,kids-palestine-football-jersey-black' | split: ','
+-%}
+{%- if id != blank -%}<div class="ops ph"><p class="lb"><span>Style</span><span class="v">{{ k[1] }}{% if id != 'kid' %}, {{ k[2] | downcase }}{% endif %}</span></p><div class="st5">{%- for h in set -%}{%- render 'trg-pick', p: all_products[h], now: product, tag: 'a' -%}{%- endfor -%}</div></div>{%- endif -%}
+{%- if colour != blank -%}
+<div class="ops dk"><p class="lb">Colour</p><div class="sw">{%- liquid
+  assign black = product
+  assign white = all_products[colour]
+  if id == 'wss' or id == 'wls'
+    assign black = all_products[colour]
+    assign white = product
+  endif
+-%}{%- render 'trg-swatch', p: black, now: product, part: 1 -%}{%- render 'trg-swatch', p: white, now: product, part: 1 -%}</div></div>
+<div class="ops dk"><p class="lb">Sleeve</p><div class="sw">{%- liquid
+  assign short = product
+  assign long = all_products[sleeve]
+  if id == 'bls' or id == 'wls'
+    assign short = all_products[sleeve]
+    assign long = product
+  endif
+-%}{%- render 'trg-swatch', p: short, now: product, part: 2 -%}{%- render 'trg-swatch', p: long, now: product, part: 2 -%}</div></div>
+{%- endif -%}
+{%- unless product.has_only_default_variant -%}
+<fieldset class="ops szf"><legend class="lb">Size {%- if id != blank %} <button type="button" class="ln" data-guide>{% render 'trg-icon', name: 'ruler' %}Size guide</button>{%- endif -%}</legend><div class="szs">{%- for x in product.variants -%}<label{% unless x.available %} class="out1"{% endunless %}><input type="radio" name="size" value="{{ x.id }}" data-price="{{ x.price }}"{% if picked.id == x.id %} checked{% endif %}{% unless x.available %} disabled{% endunless %}><span>{% render 'trg-size', variant: x %}{% unless x.available %}<span class="vh"> sold out</span>{% endunless %}</span></label>{%- endfor -%}</div><p class="hint">{% if id == 'kid' %}{{ section.settings.fit_kids | escape }}{% else %}{{ section.settings.fit | escape }}{% endif %}</p></fieldset>
+{%- endunless -%}
+{%- if id != blank -%}
+{%- liquid
+  assign other = 'palestine-football-jersey-black-half-sleeve'
+  if id == 'bss' or id == 'bls'
+    assign other = 'palestine-t-shirt-white-half-sleeve'
+  endif
+-%}
+<div class="jd2 ph" data-two hidden><p class="lb"><span>Second jersey</span><button type="button" class="ln" data-less>Remove</button></p><div class="st5" role="radiogroup" aria-label="Style of the second jersey">{%- for h in set -%}{%- render 'trg-pick', p: all_products[h], now: all_products[other], tag: 'label' -%}{%- endfor -%}</div><fieldset><legend class="lb"><span>Size</span><span class="v" data-two-name></span></legend><div class="szs" data-two-sizes></div></fieldset><p class="sv"><span>{{ settings.trg_off2 }}% off and free delivery</span><b data-two-save></b></p></div>
+<script type="application/json" data-jerseys>[{%- assign first = true -%}{%- for h in set -%}{%- assign p = all_products[h] -%}{%- if p.available -%}{%- capture x -%}{% render 'trg-kit', product: p %}{%- endcapture -%}{%- assign x = x | strip | split: '|' -%}{%- unless first -%},{%- endunless -%}{%- assign first = false -%}{"h":{{ p.handle | json }},"n":{% if x[0] == 'kid' %}{{ x[1] | json }}{% else %}{{ x[1] | append: ', ' | append: x[2] | replace: ', L', ', l' | replace: ', S', ', s' | json }}{% endif %},"v":[{%- for q in p.variants -%}{%- capture z -%}{% render 'trg-size', variant: q %}{%- endcapture -%}{"id":{{ q.id }},"p":{{ q.price }},"ok":{{ q.available }},"t":{{ z | strip | json }}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]}{%- endif -%}{%- endfor -%}]</script>
+{%- endif -%}
+<fieldset class="ops dk"><legend class="lb">Buy more, give more</legend><div class="deal"><label><input type="radio" name="quantity" value="1" checked><span><b>1</b><em>jersey</em></span></label><label><input type="radio" name="quantity" value="2"><span><b>2</b><em>{{ settings.trg_off2 }}% off</em></span></label><label><input type="radio" name="quantity" value="3"><span><b>3</b><em>{{ settings.trg_off3 }}% off</em></span></label><label><input type="radio" name="quantity" value="4"><span><b>4</b><em>{{ settings.trg_off4 }}% off</em></span></label></div><p class="hint">{{ section.settings.deal | escape }}</p></fieldset>
+<button class="btn add2" name="add"{% unless product.available %} disabled{% endunless %}>{% if product.available %}<span data-lbl>Add to basket</span><span data-sum>{{ v.price | money }}</span>{% else %}Sold out{% endif %}</button><p class="msg" role="alert"></p>
+<p class="un ph">{% render 'trg-icon', name: 'truck' %}<span data-ship data-one="{{ section.settings.ship1 | escape }}" data-two="{{ section.settings.ship2 | escape }}">{{ section.settings.ship1 | escape }}</span>{% render 'trg-icon', name: 'back' %}<span>30-day returns</span></p>
+{%- if id != blank and product.available -%}{%- capture ox -%}{% render 'trg-kit', product: all_products[other] %}{%- endcapture -%}{%- assign ox = ox | strip | split: '|' -%}<div class="ad2 ph" data-offer><span class="th">{%- render 'trg-media', asset: ox[0], alt: '', sizes: '60px' -%}</span><p><b>Add a second jersey</b><span>{{ settings.trg_off2 }}% off both and free delivery</span></p><button type="button" class="btn">Add</button></div>{%- endif -%}
+{%- if section.settings.express and product.available -%}<div class="fast"{% unless picked or product.has_only_default_variant %} hidden{% endunless %}>{{ form | payment_button }}</div>{%- endif -%}
+{%- endform -%}
+<ul class="sure dk"><li>{% render 'trg-icon', name: 'heart' %}100% of profits donated</li><li>{% render 'trg-icon', name: 'globe' %}Duties paid: GCC, EU and USA</li><li>{% render 'trg-icon', name: 'back' %}30-day returns and exchanges</li><li>{% render 'trg-icon', name: 'lock' %}Secure checkout</li></ul>
+<a class="gives" href="{{ section.settings.gives }}"><p><b>£{{ total }}</b> donated so far<span class="ph pct">{% render 'trg-goal', part: 'pct' %}%</span></p>{% render 'trg-goal' %}</a>
+<div class="accs">
+{%- for block in section.blocks -%}
+  {%- if block.type == '@app' -%}{% render block %}{%- continue -%}{%- endif -%}
+  {%- if block.settings.who == 'kids' and id != 'kid' -%}{%- continue -%}{%- endif -%}{%- if block.settings.who == 'adult' and id == 'kid' -%}{%- continue -%}{%- endif -%}
+  {%- render 'trg-acc', q: block.settings.title, a: block.settings.text, open: forloop.index, block: block -%}
+{%- endfor -%}
+{%- if section.settings.ask -%}<details id="ask"><summary>Have a question? Ask us{% render 'trg-icon', name: 'plus' %}</summary><div class="rich">
+  {%- form 'contact', class: 'ask', id: 'ProductQuestionForm' -%}{%- if form.posted_successfully? -%}<p role="status">Thank you. Your question has been sent.</p>{%- else -%}{%- if form.errors -%}<div role="alert">{{ form.errors | default_errors }}</div>{%- endif -%}
+  <input type="hidden" name="contact[Product]" value="{{ product.title | escape }}"><label>Your email<input type="email" name="contact[email]" autocomplete="email" required></label><label>Your question<textarea name="contact[body]" rows="3" required></textarea></label><button class="btn">Send question</button>{%- endif -%}{%- endform -%}</div></details>{%- endif -%}
+</div></div></div></div>
+<div class="bar2 pb" inert>{% if product.available %}<button type="button" class="btn" data-top><span data-lbl>Add to basket</span><span data-sum>{{ v.price | money }}</span></button>{% endif %}</div>
+{%- if id != blank -%}<dialog class="guided" aria-label="Size guide"><button type="button" class="x" aria-label="Close">{% render 'trg-icon', name: 'plus' %}</button>{% render 'trg-sizes', id: id %}</dialog>{%- endif -%}
+{%- render 'trg-product-data', product: product -%}
+
+{% schema %}
+{
+  "name": "TRG product",
+  "settings": [
+    {
+      "type": "url",
+      "id": "shop",
+      "label": "Shop link"
+    },
+    {
+      "type": "url",
+      "id": "gives",
+      "label": "Donation bar links to"
+    },
+    {
+      "type": "checkbox",
+      "id": "built_in",
+      "label": "Use the designed photo set",
+      "default": true,
+      "info": "Off: show the photos saved on the product in Shopify, in their order."
+    },
+    {
+      "type": "checkbox",
+      "id": "express",
+      "label": "Show Shop Pay and other express buttons",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "ask",
+      "label": "Show the question form",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "fit",
+      "label": "Size tip",
+      "default": "Regular football fit. Size up if you like it looser."
+    },
+    {
+      "type": "text",
+      "id": "fit_kids",
+      "label": "Size tip, kids",
+      "default": "Choose your child’s usual clothing size."
+    },
+    {
+      "type": "text",
+      "id": "deal",
+      "label": "Offer note",
+      "default": "Free worldwide delivery on 2 or more. Mix sizes and colours in your basket."
+    },
+    {
+      "type": "text",
+      "id": "ship1",
+      "label": "Phone: delivery line, one jersey",
+      "default": "Free delivery on 2 or more"
+    },
+    {
+      "type": "text",
+      "id": "ship2",
+      "label": "Phone: delivery line, two jerseys",
+      "default": "Free worldwide delivery"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "info",
+      "name": "Question",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Question"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Answer"
+        },
+        {
+          "type": "select",
+          "id": "who",
+          "label": "Show on",
+          "default": "all",
+          "options": [
+            {
+              "value": "all",
+              "label": "All jerseys"
+            },
+            {
+              "value": "adult",
+              "label": "Adult jerseys"
+            },
+            {
+              "value": "kids",
+              "label": "Kids’ jerseys"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "@app"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "product"
+    ]
+  }
+}
+{% endschema %}

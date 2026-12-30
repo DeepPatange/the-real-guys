@@ -1,0 +1,23 @@
+{%- liquid
+  comment
+    Photos pasted into articles are small copies; ask for larger ones. Blank lines typed as spacing are dropped.
+  endcomment
+  assign body = article.content | replace: '_480x480.', '_1200x1200.' | replace: '_600x600.', '_1200x1200.'
+  assign body = body | replace: '<div style="text-align: center;"><br></div>', '' | replace: '<div style="text-align: center;"></div>', ''
+  assign body = body | replace: '<p>&nbsp;</p>', '' | replace: '<p> </p>', '' | replace: '<p style="text-align: left;">&nbsp;</p>', '' | replace: '<p style="text-align: left;"> </p>', ''
+-%}
+<article class="read" data-look="ink"><header class="wrap">{% render 'trg-crumb', t1: 'Blog', u1: blog.url, here: article.title %}<h1>{{ article.title | escape }}</h1><time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: '%B %-d, %Y' }}</time></header>{%- if article.image -%}<figure class="lead">{%- render 'trg-media', image: article.image, alt: article.image.alt, load: 'eager', sizes: '(max-width: 860px) 100vw, 820px' -%}</figure>{%- endif -%}<div class="wrap"><div class="rich">{{ body }}</div></div></article>
+{%- render 'trg-comments', article: article, blog: blog -%}
+{%- render 'trg-article-data', article: article -%}
+
+{% schema %}
+{
+  "name": "TRG article",
+  "settings": [],
+  "enabled_on": {
+    "templates": [
+      "article"
+    ]
+  }
+}
+{% endschema %}

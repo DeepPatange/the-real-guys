@@ -1,0 +1,101 @@
+{%- assign s = section.settings -%}
+<section class="split{% if s.style != blank %} {{ s.style }}{% endif %}" data-look="{% if s.style == 'film2' %}glass{% else %}leaf{% endif %}"><div>{% render 'trg-crumb', here: page.title %}{%- if s.when != blank -%}<p class="when">{{ s.when | escape }}</p>{%- endif -%}<h1>{{ s.heading | escape }}</h1>{%- if s.lead != blank -%}<p class="lg">{{ s.lead | escape }}</p>{%- endif -%}{{ s.text }}
+  {%- if section.blocks.size > 0 -%}<dl>{%- for block in section.blocks -%}<div {{ block.shopify_attributes }}><dt>{{ block.settings.text | escape }}</dt><dd>{{ block.settings.number | escape }}</dd></div>{%- endfor -%}</dl>{%- endif -%}</div>
+  <figure>{%- render 'trg-media', image: s.image, asset: s.asset, alt: s.alt, load: 'eager', sizes: '(max-width: 720px) 100vw, 50vw' -%}{%- if s.caption != blank -%}<figcaption>{{ s.caption | escape }}</figcaption>{%- endif -%}</figure></section>
+
+{% schema %}
+{
+  "name": "TRG split opening",
+  "settings": [
+    {
+      "type": "select",
+      "id": "style",
+      "label": "Style",
+      "default": "",
+      "options": [
+        {
+          "value": "",
+          "label": "Green"
+        },
+        {
+          "value": "film2",
+          "label": "Dark"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "when",
+      "label": "Line above the heading"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Page heading",
+      "default": "Heading"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Opening line"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Photo",
+      "info": "Leave empty to use the photo that ships with the theme."
+    },
+    {
+      "type": "text",
+      "id": "asset",
+      "label": "Theme photo name",
+      "info": "Built-in photo, used when no photo is picked."
+    },
+    {
+      "type": "text",
+      "id": "alt",
+      "label": "Describe the photo"
+    },
+    {
+      "type": "text",
+      "id": "caption",
+      "label": "Caption"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "fact",
+      "name": "Fact",
+      "settings": [
+        {
+          "type": "text",
+          "id": "number",
+          "label": "Number"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "What it is"
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "max_blocks": 3,
+  "presets": [
+    {
+      "name": "TRG split opening"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17161a">
+<link rel="canonical" href="{{ canonical_url }}">
+<meta name="google-site-verification" content="8OIi3SfIyr3ff_6MwEIAOVySDryoVRQt7u8vVc8M5jk">
+{%- if settings.favicon != blank %}
+<link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
+{%- endif %}
+<title>
+  {{ page_title }}
+  {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
+  {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
+  {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+</title>
+{%- if page_description %}
+<meta name="description" content="{{ page_description | escape }}">
+{%- endif %}
+{% render 'meta-tags' %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&family=Libre+Caslon+Text:ital@1&display=swap">
+{%- if request.page_type contains 'customers/' %}
+{{ 'base.css' | asset_url | stylesheet_tag }}
+{%- endif %}
+{{ 'trg.css' | asset_url | stylesheet_tag }}
+{{ content_for_header }}
+<script src="{{ 'trg.js' | asset_url }}" defer></script>
+{% render 'trg-org' %}
+</head>
+{%- liquid
+  assign cls = 'sub'
+  if request.page_type == 'index'
+    assign cls = 'home'
+  elsif request.page_type == 'product'
+    assign cls = 'sub onpdp'
+  elsif request.page_type == 'policy'
+    assign cls = 'sub onpol'
+  endif
+%}
+<body class="{{ cls }}">
+<a class="skip" href="#main">Skip to content</a>
+{% sections 'trg-header-group' %}
+<main id="main" tabindex="-1">
+{%- if request.page_type == 'page' and template.suffix == blank and page.handle != 'our-story' -%}
+  {%- comment -%} The default page template is Our Story. Any other page without its own template shows its own text. {%- endcomment -%}
+  {%- render 'trg-plain', title: page.title, body: page.content -%}
+{%- else -%}
+  {{ content_for_layout }}
+{%- endif -%}
+</main>
+{% sections 'trg-footer-group' %}
+<dialog class="bagd" aria-label="Basket"><div class="bh"><h2>Your basket</h2><button type="button" class="x" aria-label="Close">{% render 'trg-icon', name: 'plus' %}</button></div><div class="bb" data-basket></div></dialog>
+<dialog class="filmd" aria-label="Film"><button type="button" class="x" aria-label="Close">{% render 'trg-icon', name: 'plus' %}</button><video controls playsinline></video></dialog>
+<script>
+window.TRG = {
+  root: {{ routes.root_url | json }}, cart: {{ routes.cart_url | json }}, add: {{ routes.cart_add_url | json }}, change: {{ routes.cart_change_url | json }},
+  shop: {{ settings.trg_shop.url | default: '/collections/palestine-charity-jerseys' | json }},
+  currency: {{ cart.currency.iso_code | json }}, locale: {{ request.locale.iso_code | json }}, country: {{ localization.country.iso_code | json }},
+  off: { 1: 0, 2: {{ settings.trg_off2 | divided_by: 100.0 }}, 3: {{ settings.trg_off3 | divided_by: 100.0 }}, 4: {{ settings.trg_off4 | divided_by: 100.0 }} }
+};
+</script>
+</body>
+</html>

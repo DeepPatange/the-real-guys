@@ -1,0 +1,216 @@
+{
+  "sections": {
+    "open": {
+      "type": "trg-split",
+      "blocks": {
+        "fact_1": {
+          "type": "fact",
+          "settings": {
+            "number": "£80,000+",
+            "text": "raised for Medical Aid for Palestinians on the night"
+          }
+        },
+        "fact_2": {
+          "type": "fact",
+          "settings": {
+            "number": "15+",
+            "text": "acclaimed actors wore the TRG jersey that night"
+          }
+        }
+      },
+      "block_order": [
+        "fact_1",
+        "fact_2"
+      ],
+      "settings": {
+        "style": "film2",
+        "when": "Sunday 12 October 2025, Troxy, London",
+        "heading": "Cinema for Gaza",
+        "lead": "Pride and Prejudice, a live table read in support of MAP",
+        "text": "<p>An event in support of Medical Aid for Palestinians (MAP) and The Real Guys were proud to be part of it.</p>",
+        "asset": "k-susan2",
+        "alt": "Susan Wokoma in the black jersey",
+        "caption": "Susan Wokoma"
+      }
+    },
+    "night": {
+      "type": "trg-photos",
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "asset": "n-3",
+            "alt": "The cast seated across the Troxy stage",
+            "shape": "ph",
+            "row": "1"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "asset": "n-1",
+            "alt": "Aiysha Hart reading on stage in the white jersey",
+            "shape": "ph",
+            "row": "1"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "asset": "n-4",
+            "alt": "Mawaan Rizwan on stage in the black jersey",
+            "shape": "ph",
+            "row": "1"
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "asset": "n-2",
+            "alt": "Susan Wokoma reading on stage in the black jersey",
+            "shape": "ph",
+            "row": "1"
+          }
+        },
+        "item_5": {
+          "type": "item",
+          "settings": {
+            "asset": "n-5",
+            "alt": "Two of the cast in black jerseys on stage",
+            "shape": "ph",
+            "row": "1"
+          }
+        },
+        "item_6": {
+          "type": "item",
+          "settings": {
+            "asset": "n-7",
+            "alt": "A cast member smiling in the black jersey",
+            "shape": "ph",
+            "row": "1"
+          }
+        },
+        "item_7": {
+          "type": "item",
+          "settings": {
+            "asset": "n-6",
+            "alt": "The cast laughing on stage",
+            "shape": "ph",
+            "row": "1"
+          }
+        },
+        "item_8": {
+          "type": "item",
+          "settings": {
+            "asset": "n-8",
+            "alt": "The black jersey under stage light",
+            "shape": "ph",
+            "row": "1"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8"
+      ],
+      "settings": {
+        "heading": "Inside Cinema for Gaza",
+        "label": "Photos from the night",
+        "credit": "<p>Official photography by <a href=\"https://benpetercatchpole.com/CINEMA-FOR-GAZA\">Ben Peter Catchpole</a>, provided by Cinema for Gaza</p>"
+      }
+    },
+    "words": {
+      "type": "trg-text",
+      "settings": {
+        "heading": "When culture stands with conscience.",
+        "text": "<p>On Sunday 12 October 2025, the historic Troxy venue in London hosted something truly remarkable.</p><p>Cinema for Gaza, a live table read of Jane Austen’s Pride and Prejudice, brought together some of Britain’s most celebrated actors, all united by a single purpose: to stand with the people of Palestine.</p><p>Directed by <strong>Nida Manzoor</strong>, the evening featured an extraordinary cast including <strong>Ambika Mod</strong> as Elizabeth Bennet, <strong>Daisy Ridley</strong> as Mr Darcy, along with <strong>Jenna Coleman</strong>, <strong>Jameela Jamil</strong>, <strong>Nish Kumar</strong>, <strong>Morfydd Clark</strong>, <strong>Himesh Patel</strong>, <strong>Susan Wokoma</strong>, <strong>Mawaan Rizwan</strong>, <strong>Aiysha Hart</strong>, <strong>Priya Kansara</strong>, <strong>Amar Chadha-Patel</strong>, <strong>Jeff Mirza</strong>, <strong>Shazia Mirza</strong> and <strong>Asim Chaudhry</strong>, all performing for an audience who came to show their solidarity.</p><p>The event was organised in support of <a href=\"https://www.map.org.uk/\"><strong>Medical Aid for Palestinians (MAP)</strong>,</a> one of the most trusted humanitarian organisations delivering life-saving medical care on the ground in Gaza. Every ticket sold, every pound raised, went directly to people in desperate need.</p><p>The Real Guys were honoured to be invited by MAP to be part of this historic evening. We gifted every member of the cast and staff a TRG jersey. Not as a fashion statement, but as an act of solidarity. Every sale generated that evening was donated directly to Medical Aid for Palestinians.</p><p>We are a small brand. But that night, standing alongside some of Britain's finest talent and one of the world's most respected humanitarian charities, we were reminded of exactly why The Real Guys exists. Not to sell clothing. But to turn every purchase into something that matters.</p><p>Every jersey worn that night carried the same message as every jersey we sell. <em>Real people. Real support. Real impact.</em></p><p>We are deeply grateful to everyone who supported Cinema for Gaza, to MAP for welcoming us, to the incredible cast and director Nida Manzoor, and to every single person who came through those doors that night. You made it real. Thank you for supporting the cause. 🙏</p>",
+        "style": "chap",
+        "lead": true
+      }
+    },
+    "cast": {
+      "type": "trg-cast",
+      "blocks": {
+        "person_1": {
+          "type": "person",
+          "settings": {
+            "name": "Himesh Patel",
+            "asset": "c-himesh"
+          }
+        },
+        "person_2": {
+          "type": "person",
+          "settings": {
+            "name": "Aiysha Hart",
+            "asset": "c-aiysha2"
+          }
+        },
+        "person_3": {
+          "type": "person",
+          "settings": {
+            "name": "Susan Wokoma",
+            "asset": "c-susan"
+          }
+        },
+        "person_4": {
+          "type": "person",
+          "settings": {
+            "name": "Mawaan Rizwan",
+            "asset": "c-mawaan"
+          }
+        },
+        "person_5": {
+          "type": "person",
+          "settings": {
+            "name": "Asim Chaudhry",
+            "asset": "c-asim2"
+          }
+        }
+      },
+      "block_order": [
+        "person_1",
+        "person_2",
+        "person_3",
+        "person_4",
+        "person_5"
+      ],
+      "settings": {
+        "heading": "They wore it with purpose.",
+        "text": "<p>A selection of the cast photographed wearing The Real Guys Palestine jersey on the night.</p>"
+      }
+    },
+    "poster": {
+      "type": "trg-pair",
+      "settings": {
+        "style": "letter",
+        "heading": "Poster artwork by Shehzil Malik.",
+        "text": "<p>See more of Shehzil’s work and the full Cinema for Gaza collection at <a href=\"https://www.shehzil.com/cinema4gaza\">shehzil.com/cinema4gaza</a>.</p><p>Missed the event? You can still watch the full table read and support the cause, via Medical Aid for Palestinians. Please consider donating while you watch.</p>",
+        "image": "shopify://shop_images/Poster.webp",
+        "alt": "Cinema for Gaza poster by Shehzil Malik"
+      }
+    },
+    "band": {
+      "type": "trg-band",
+      "settings": {
+        "heading": "Wear what they wore",
+        "text": "<p>The same jersey worn on that stage in London is available now. Every purchase is a direct contribution to humanitarian aid for the people of Palestine. Learn more in <a href=\"/pages/our-story\">our story</a> and our <a href=\"/pages/charity-commitment\">charity commitment</a>.</p>",
+        "link_text": "Shop jerseys",
+        "link": "/collections/palestine-charity-jerseys"
+      }
+    }
+  },
+  "order": [
+    "open",
+    "night",
+    "words",
+    "cast",
+    "poster",
+    "band"
+  ]
+}

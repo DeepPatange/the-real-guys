@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "cart": {
+      "type": "trg-cart",
+      "settings": {}
+    }
+  },
+  "order": [
+    "cart"
+  ]
+}

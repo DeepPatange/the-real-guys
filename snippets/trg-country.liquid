@@ -1,0 +1,12 @@
+{%- comment -%} Country and currency. Changing it reloads the shop in that currency, as the live site does. {%- endcomment -%}
+{%- if localization.available_countries.size > 1 -%}
+  {%- form 'localization', id: form_id, class: 'cty' -%}
+    <label for="{{ form_id }}-s"><span class="vh">Country and currency</span>{% render 'trg-icon', name: 'globe' %}</label>
+    <select id="{{ form_id }}-s" name="country_code" data-country>
+      {%- for c in localization.available_countries -%}
+        <option value="{{ c.iso_code }}"{% if c.iso_code == localization.country.iso_code %} selected{% endif %}>{{ c.name }} ({{ c.currency.iso_code }} {{ c.currency.symbol }})</option>
+      {%- endfor -%}
+    </select>
+    <noscript><button>Update</button></noscript>
+  {%- endform -%}
+{%- endif -%}

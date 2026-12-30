@@ -1,0 +1,54 @@
+{%- comment -%} Shown on phones only, on jersey pages {%- endcomment -%}
+{%- capture kit -%}{% render 'trg-kit', product: product %}{%- endcapture -%}{%- assign k = kit | strip | split: '|' -%}{%- assign id = k[0] -%}
+{%- capture a -%}{% render 'trg-size', variant: product.variants.first %}{%- endcapture -%}{%- capture b -%}{% render 'trg-size', variant: product.variants.last %}{%- endcapture -%}
+<section class="ph specs" data-look="paper"><ul><li>{% render 'trg-icon', name: 'leaf' %}<b>{{ section.settings.t1 | escape }}</b><span>{{ section.settings.s1 | escape }}</span></li><li>{% render 'trg-icon', name: 'shirt' %}<b>{{ section.settings.t2 | escape }}</b><span>{% if id == 'kid' %}{{ k[2] }}{% else %}Sizes {{ a | strip }}–{{ b | strip }}{% endif %}</span></li><li>{% render 'trg-icon', name: 'wash' %}<b>{{ section.settings.t3 | escape }}</b><span>{{ section.settings.s3 | escape }}</span></li></ul></section>
+
+{% schema %}
+{
+  "name": "TRG phone: specs",
+  "settings": [
+    {
+      "type": "text",
+      "id": "t1",
+      "label": "First title",
+      "default": "Lightweight"
+    },
+    {
+      "type": "text",
+      "id": "s1",
+      "label": "First line",
+      "default": "Quick-dry polyester"
+    },
+    {
+      "type": "text",
+      "id": "t2",
+      "label": "Second title",
+      "default": "Regular fit",
+      "info": "The line under it is the size range."
+    },
+    {
+      "type": "text",
+      "id": "t3",
+      "label": "Third title",
+      "default": "Machine wash"
+    },
+    {
+      "type": "text",
+      "id": "s3",
+      "label": "Third line",
+      "default": "Mild detergent, line dry"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "TRG phone: specs"
+    }
+  ]
+}
+{% endschema %}

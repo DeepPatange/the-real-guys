@@ -1,0 +1,5 @@
+{%- comment -%} One small jersey tile. tag: 'a' links to that jersey, 'label' picks it as the second one. now: the jersey that is chosen {%- endcomment -%}
+{%- if p != blank -%}{%- capture kit -%}{% render 'trg-kit', product: p %}{%- endcapture -%}{%- assign k = kit | strip | split: '|' -%}{%- capture name -%}{{ k[1] }}{% if k[0] != 'kid' %}, {{ k[2] | downcase }}{% endif %}{%- endcapture -%}
+{%- if tag == 'a' -%}<a href="{{ p.url }}" aria-label="{{ name }}"{% if p.id == now.id %} aria-current="true"{% endif %}>{%- render 'trg-media', asset: k[0], alt: '', sizes: '66px' -%}{% if k[0] == 'kid' %}<small>Kids</small>{% endif %}</a>
+{%- elsif p.available -%}<label><input type="radio" name="style2" value="{{ p.handle }}" aria-label="{{ name }}"{% if p.id == now.id %} checked{% endif %}><span>{%- render 'trg-media', asset: k[0], alt: '', sizes: '66px' -%}</span>{% if k[0] == 'kid' %}<small>Kids</small>{% endif %}</label>{%- endif -%}
+{%- endif -%}

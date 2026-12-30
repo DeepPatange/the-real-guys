@@ -1,0 +1,83 @@
+{
+  "name": "Menu",
+  "type": "header",
+  "sections": {
+    "menu": {
+      "type": "trg-header",
+      "blocks": {
+        "link_1": {
+          "type": "link",
+          "settings": {
+            "text": "Shop",
+            "link": "/collections/palestine-charity-jerseys"
+          }
+        },
+        "link_2": {
+          "type": "link",
+          "settings": {
+            "text": "Our story",
+            "link": "/pages/our-story"
+          }
+        },
+        "link_3": {
+          "type": "link",
+          "settings": {
+            "text": "Impact",
+            "link": "/pages/impact"
+          }
+        },
+        "link_4": {
+          "type": "link",
+          "settings": {
+            "text": "Charity commitment",
+            "link": "/pages/charity-commitment"
+          }
+        },
+        "link_5": {
+          "type": "link",
+          "settings": {
+            "text": "Cinema for Gaza",
+            "link": "/pages/cinema-for-gaza"
+          }
+        },
+        "link_6": {
+          "type": "link",
+          "settings": {
+            "text": "FAQs",
+            "link": "/pages/faqs"
+          }
+        },
+        "link_7": {
+          "type": "link",
+          "settings": {
+            "text": "Blog",
+            "link": "/blogs/news"
+          }
+        },
+        "link_8": {
+          "type": "link",
+          "settings": {
+            "text": "Contact",
+            "link": "/pages/contact"
+          }
+        }
+      },
+      "block_order": [
+        "link_1",
+        "link_2",
+        "link_3",
+        "link_4",
+        "link_5",
+        "link_6",
+        "link_7",
+        "link_8"
+      ],
+      "settings": {
+        "total_link": "/pages/impact"
+      }
+    }
+  },
+  "order": [
+    "menu"
+  ]
+}

@@ -1,0 +1,19 @@
+<section class="shop plp" data-look="paper"><div class="wrap phead"><h1>We can’t find that page.</h1><p>It may have moved. Try the shop, or <a href="{{ routes.search_url }}">search the site</a>.</p></div><div class="grid">{%- for p in section.settings.collection.products limit: 3 -%}{%- render 'trg-card', product: p, section_id: section.id -%}{%- endfor -%}</div></section>
+
+{% schema %}
+{
+  "name": "TRG page not found",
+  "settings": [
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "404"
+    ]
+  }
+}
+{% endschema %}

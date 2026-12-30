@@ -1,0 +1,40 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "markets": {
+    "gb": {
+      "parent": "@default"
+    },
+    "uae": {
+      "parent": "@default"
+    },
+    "eu": {
+      "parent": "@default"
+    },
+    "australia": {
+      "parent": "@default"
+    },
+    "canada": {
+      "parent": "@default"
+    },
+    "ksa": {
+      "parent": "@default"
+    },
+    "new-zealand": {
+      "parent": "@default"
+    },
+    "qatar": {
+      "parent": "@default"
+    },
+    "united": {
+      "parent": "@default"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{%- comment -%} One tile in a moving row, from an "item" block. cap: false hides the caption {%- endcomment -%}
+{%- liquid
+  assign s = block.settings
+  assign film_url = ''
+  if s.film != blank
+    assign mp4 = s.film.sources | where: 'format', 'mp4' | last
+    assign film_url = mp4.url
+  elsif s.film_asset != blank
+    assign film_url = 'trg-' | append: s.film_asset | append: '.mp4' | asset_url
+  endif
+-%}
+<figure class="it{% if s.shape != blank %} {{ s.shape }}{% endif %}" {{ block.shopify_attributes }}>
+  {%- if film_url != blank -%}
+    <button type="button" class="play" data-film="{{ film_url }}" aria-label="Watch the {{ s.title | downcase | escape }} film, with sound">
+      {%- render 'trg-media', image: s.image, asset: s.asset, alt: '', sizes: '(max-width: 720px) 70vw, 420px' -%}
+      <span>{% render 'trg-icon', name: 'play' %}Watch the film{% if s.film_length != blank %}<small>{{ s.film_length }}</small>{% endif %}</span></button>
+  {%- else -%}
+    {%- render 'trg-media', image: s.image, asset: s.asset, video: s.video, clip: s.clip, alt: s.alt, sizes: '(max-width: 720px) 70vw, 420px' -%}
+  {%- endif -%}
+  {%- if cap != false and s.title != blank -%}<figcaption><b>{{ s.title | escape }}</b> {{ s.place | escape }}</figcaption>{%- endif -%}
+</figure>

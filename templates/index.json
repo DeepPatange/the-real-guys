@@ -1,0 +1,1035 @@
+{
+  "sections": {
+    "hero": {
+      "type": "trg-hero",
+      "blocks": {
+        "photo_1": {
+          "type": "photo",
+          "settings": {
+            "product": "palestine-football-jersey-black-half-sleeve",
+            "asset": "hero-asim",
+            "alt": "Asim Chaudhry in the black short sleeve jersey"
+          }
+        },
+        "photo_2": {
+          "type": "photo",
+          "settings": {
+            "product": "palestine-t-shirt-white-full-sleeve",
+            "asset": "hero-aiysha",
+            "alt": "Aiysha Hart in the white long sleeve jersey"
+          }
+        }
+      },
+      "block_order": [
+        "photo_1",
+        "photo_2"
+      ],
+      "settings": {
+        "start": "Wear the",
+        "words": "cause, hope, story, change",
+        "message": "100% of profits go to aid in Palestine.",
+        "line": "Palestine football jerseys for adults and kids.",
+        "button": "Shop jerseys",
+        "link": "/collections/palestine-charity-jerseys"
+      }
+    },
+    "trust": {
+      "type": "trg-trust",
+      "blocks": {
+        "point_1": {
+          "type": "point",
+          "settings": {
+            "icon": "star"
+          }
+        },
+        "point_2": {
+          "type": "point",
+          "settings": {
+            "icon": "heart",
+            "bold": "100%",
+            "text": "of profits donated"
+          }
+        },
+        "point_3": {
+          "type": "point",
+          "settings": {
+            "icon": "truck",
+            "bold": "Free",
+            "text": "delivery on 2+"
+          }
+        },
+        "point_4": {
+          "type": "point",
+          "settings": {
+            "icon": "back",
+            "bold": "30 days",
+            "text": "to return"
+          }
+        }
+      },
+      "block_order": [
+        "point_1",
+        "point_2",
+        "point_3",
+        "point_4"
+      ],
+      "settings": {}
+    },
+    "say": {
+      "type": "trg-text",
+      "settings": {
+        "style": "say",
+        "heading": "The cause is bigger than the jersey.",
+        "text": "<p>The Real Guys is a UK brand selling Palestine football jerseys in black and white, with short and long sleeves, plus kids’ sizes in black. We donate 100% of profits to humanitarian aid for families in Palestine.</p>",
+        "link_text": "Read our story",
+        "link": "/pages/our-story"
+      }
+    },
+    "shop": {
+      "type": "trg-shop",
+      "blocks": {
+        "photo_1": {
+          "type": "photo",
+          "settings": {
+            "product": "palestine-football-jersey-black-half-sleeve",
+            "asset": "shop-mawaan",
+            "alt": "Mawaan Rizwan in the black short sleeve jersey",
+            "text": "Black, short sleeve",
+            "place": "start"
+          }
+        }
+      },
+      "block_order": [
+        "photo_1"
+      ],
+      "settings": {
+        "collection": "palestine-charity-jerseys",
+        "heading": "Pick your jersey",
+        "style": "home",
+        "save": true
+      }
+    },
+    "meaning": {
+      "type": "trg-meaning",
+      "blocks": {
+        "point_1": {
+          "type": "point",
+          "settings": {
+            "title": "Falasteen",
+            "text": "The Arabic word for Palestine, written in calligraphy across the chest.",
+            "asset": "d-word",
+            "part": "wordsq",
+            "alt": "White Arabic calligraphy on the black jersey"
+          }
+        },
+        "point_2": {
+          "type": "point",
+          "settings": {
+            "title": "Keffiyeh sleeves",
+            "text": "Red on one arm, green on the other, in a lattice inspired by the traditional Palestinian keffiyeh.",
+            "asset": "d-sleeves",
+            "part": "sleeve",
+            "alt": "Red and green lattice sleeves"
+          }
+        },
+        "point_3": {
+          "type": "point",
+          "settings": {
+            "title": "The key",
+            "text": "The crest holds the Palestinian flag and a key, for the homes Palestinians were forced to leave and the hope of return.",
+            "asset": "d-crest",
+            "part": "crest",
+            "alt": "Embroidered gold crest with the Palestinian flag and a key"
+          }
+        },
+        "point_4": {
+          "type": "point",
+          "settings": {
+            "title": "The back",
+            "text": "The map of Palestine sits under the name, with a small flag at the collar.",
+            "asset": "d-back",
+            "part": "back",
+            "alt": "The word Palestine and the map on the back of the black jersey"
+          }
+        }
+      },
+      "block_order": [
+        "point_1",
+        "point_2",
+        "point_3",
+        "point_4"
+      ],
+      "settings": {
+        "heading": "Some jerseys represent a team. This one represents a people."
+      }
+    },
+    "aid": {
+      "type": "trg-aid",
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/aid12.webp",
+            "film_asset": "f-formula",
+            "film_length": "0:37",
+            "title": "Baby formula",
+            "place": "North Gaza, September 2025",
+            "shape": "sq",
+            "row": "1"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jul-1",
+            "alt": "A volunteer beside water tanks under a TRG and Al-Qulub Trust banner",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "asset": "g-oct-3",
+            "alt": "A baker pulling flatbread from the oven",
+            "title": "Bread",
+            "place": "Khan Yunis, October 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "asset": "g-nov-2",
+            "alt": "A volunteer smiling as he serves a hot meal",
+            "title": "Soup kitchen",
+            "place": "South Gaza, November 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_5": {
+          "type": "item",
+          "settings": {
+            "asset": "g-med-1",
+            "alt": "A volunteer beside rows of red medical kits",
+            "title": "Medical relief",
+            "place": "Gaza, 2026",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_6": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jul-4",
+            "alt": "A boy carrying a full water container on his shoulder",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_7": {
+          "type": "item",
+          "settings": {
+            "clip": "v-walk",
+            "alt": "People carrying water between tents",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "wide",
+            "row": "1"
+          }
+        },
+        "item_8": {
+          "type": "item",
+          "settings": {
+            "asset": "g-dec-2",
+            "alt": "People gathering round a water truck",
+            "title": "Clean water",
+            "place": "Gaza, December 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_9": {
+          "type": "item",
+          "settings": {
+            "asset": "g-oct-4",
+            "alt": "A girl smiling with bags of bread",
+            "title": "Bread",
+            "place": "Khan Yunis, October 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_10": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jan-4",
+            "alt": "A family receiving a new tent",
+            "title": "Emergency response",
+            "place": "Gaza, January 2026",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_11": {
+          "type": "item",
+          "settings": {
+            "clip": "v-fill",
+            "alt": "Clean water filling a tank",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "wide",
+            "row": "1"
+          }
+        },
+        "item_12": {
+          "type": "item",
+          "settings": {
+            "clip": "v-pour",
+            "alt": "Water pouring into a bucket",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "wide",
+            "row": "2"
+          }
+        },
+        "item_13": {
+          "type": "item",
+          "settings": {
+            "asset": "g-oct-1",
+            "alt": "Two volunteers shaping dough",
+            "title": "Bread",
+            "place": "Khan Yunis, October 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_14": {
+          "type": "item",
+          "settings": {
+            "asset": "g-med-4",
+            "alt": "Bandages and supplies inside an open kit",
+            "title": "Medical relief",
+            "place": "Gaza, 2026",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_15": {
+          "type": "item",
+          "settings": {
+            "asset": "g-nov-1",
+            "alt": "Steaming pots behind bags of food",
+            "title": "Soup kitchen",
+            "place": "South Gaza, November 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_16": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jul-6",
+            "alt": "Families filling containers at a water truck",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_17": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/aid3.webp",
+            "film_asset": "f-eid",
+            "film_length": "0:55",
+            "title": "Eid fun day",
+            "place": "Gaza",
+            "shape": "sq",
+            "row": "2"
+          }
+        },
+        "item_18": {
+          "type": "item",
+          "settings": {
+            "asset": "g-dec-3",
+            "alt": "Hoses running from water tanks on a truck",
+            "title": "Clean water",
+            "place": "Gaza, December 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_19": {
+          "type": "item",
+          "settings": {
+            "asset": "g-oct-2",
+            "alt": "Bags of bread stacked for delivery",
+            "title": "Bread",
+            "place": "Khan Yunis, October 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_20": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jan-2",
+            "alt": "Packs of winter clothes and shoes",
+            "title": "Emergency response",
+            "place": "Gaza, January 2026",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_21": {
+          "type": "item",
+          "settings": {
+            "clip": "v-buckets",
+            "alt": "Buckets being filled with clean water",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "wide",
+            "row": "2"
+          }
+        },
+        "item_22": {
+          "type": "item",
+          "settings": {
+            "asset": "g-nov-3",
+            "alt": "Volunteers filling bowls for a queue of people",
+            "title": "Soup kitchen",
+            "place": "South Gaza, November 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_23": {
+          "type": "item",
+          "settings": {
+            "asset": "g-med-5",
+            "alt": "Medical kits loaded into a car",
+            "title": "Medical relief",
+            "place": "Gaza, 2026",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_24": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jul-3",
+            "alt": "Hands filling a jerrycan",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_25": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jan-3",
+            "alt": "Emergency vouchers being handed over",
+            "title": "Emergency response",
+            "place": "Gaza, January 2026",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_26": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/aid9.webp",
+            "alt": "A mother holding her baby and a tin of formula",
+            "title": "Baby formula",
+            "place": "North Gaza, September 2025",
+            "shape": "sq",
+            "row": "2"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_17",
+        "item_18",
+        "item_19",
+        "item_20",
+        "item_21",
+        "item_22",
+        "item_23",
+        "item_24",
+        "item_25",
+        "item_26"
+      ],
+      "settings": {
+        "total": true,
+        "heading": "donated to humanitarian aid in Palestine",
+        "label": "Aid delivered, photos and films",
+        "text": "<p>We publish donation receipts, with updates from Medical Aid for Palestinians and Al-Qulub Trust. Read our <a href=\"/pages/charity-commitment\">charity commitment</a>.</p>",
+        "link_text": "See where it went",
+        "link": "/pages/impact"
+      }
+    },
+    "pride": {
+      "type": "trg-pride",
+      "blocks": {
+        "clip_1": {
+          "type": "clip",
+          "settings": {
+            "clip": "h-sleeve"
+          }
+        },
+        "clip_2": {
+          "type": "clip",
+          "settings": {
+            "clip": "h-collar"
+          }
+        },
+        "clip_3": {
+          "type": "clip",
+          "settings": {
+            "clip": "h-white"
+          }
+        }
+      },
+      "block_order": [
+        "clip_1",
+        "clip_2",
+        "clip_3"
+      ],
+      "settings": {
+        "a1": "your",
+        "b1": "jersey",
+        "a2": "their",
+        "b2": "relief",
+        "link_text": "Shop jerseys",
+        "link": "/collections/palestine-charity-jerseys"
+      }
+    },
+    "cast": {
+      "type": "trg-cast",
+      "blocks": {
+        "person_1": {
+          "type": "person",
+          "settings": {
+            "name": "Himesh Patel",
+            "asset": "c-himesh"
+          }
+        },
+        "person_2": {
+          "type": "person",
+          "settings": {
+            "name": "Aiysha Hart",
+            "asset": "c-aiysha2"
+          }
+        },
+        "person_3": {
+          "type": "person",
+          "settings": {
+            "name": "Susan Wokoma",
+            "asset": "c-susan"
+          }
+        },
+        "person_4": {
+          "type": "person",
+          "settings": {
+            "name": "Mawaan Rizwan",
+            "asset": "c-mawaan"
+          }
+        },
+        "person_5": {
+          "type": "person",
+          "settings": {
+            "name": "Asim Chaudhry",
+            "asset": "c-asim2"
+          }
+        }
+      },
+      "block_order": [
+        "person_1",
+        "person_2",
+        "person_3",
+        "person_4",
+        "person_5"
+      ],
+      "settings": {
+        "heading": "They wore it for Gaza",
+        "text": "<p>More than 15 actors wore the jersey at Cinema for Gaza in October 2025, a live table read of Pride and Prejudice with Daisy Ridley, Jameela Jamil, Jenna Coleman and many more. The night raised over £80,000 for Medical Aid for Palestinians.</p>",
+        "link_text": "See the night",
+        "link": "/pages/cinema-for-gaza",
+        "credit": "<p>Portraits by Ben Peter Catchpole</p>"
+      }
+    },
+    "social": {
+      "type": "trg-social",
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep13.webp",
+            "alt": "Two friends in TRG jerseys in Doha, Qatar",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep43.webp",
+            "alt": "A girl in the white jersey waving a Palestinian flag",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep34.webp",
+            "alt": "The black jersey from behind at Green Man festival",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "clip": "court",
+            "alt": "Friends playing basketball in TRG jerseys",
+            "shape": "crt",
+            "row": "1"
+          }
+        },
+        "item_5": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep35.webp",
+            "alt": "A woman in the white long sleeve jersey",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_6": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep30.webp",
+            "alt": "A speaker on stage in the white jersey",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_7": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep21.webp",
+            "alt": "The black jersey from behind in a bar",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_8": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep8.webp",
+            "alt": "A mirror photo of the white jersey in Valencia, Spain",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_9": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep18.webp",
+            "alt": "The black jersey at a pub in Belfast",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_10": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep29.webp",
+            "alt": "The white jersey from behind at the beach",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_11": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep_36.webp",
+            "alt": "A woman in the black jersey",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_12": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep25.webp",
+            "alt": "The white jersey at a march",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_13": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep7.webp",
+            "alt": "A man in the white jersey",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_14": {
+          "type": "item",
+          "settings": {
+            "clip": "v-male",
+            "alt": "The white short sleeve jersey turning round",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_15": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep40.webp",
+            "alt": "A man in the black jersey",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_16": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep9.webp",
+            "alt": "A woman in the black jersey, captioned in Irish",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_17": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep42.webp",
+            "alt": "Two cyclists in the black and white jerseys",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_18": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep33.webp",
+            "alt": "The white jersey over a long sleeve top",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_19": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep12.webp",
+            "alt": "A man in the white jersey",
+            "shape": "st",
+            "row": "1"
+          }
+        },
+        "item_20": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep17.webp",
+            "alt": "The white jersey under a hoodie: Stand for nothing, fall for anything",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_21": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep23.webp",
+            "alt": "Black and white jerseys at the University of York",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_22": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep4.webp",
+            "alt": "A close-up of the crest and calligraphy",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_23": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep32.webp",
+            "alt": "The white jersey on a hanger",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_24": {
+          "type": "item",
+          "settings": {
+            "clip": "v-unbox",
+            "alt": "A black jersey being unpacked",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_25": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep19.webp",
+            "alt": "The black jersey, bought as a gift",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_26": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep28.webp",
+            "alt": "The white jersey in the sun",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_27": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep38.webp",
+            "alt": "Black and white jerseys side by side",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_28": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep10.webp",
+            "alt": "The back of the black jersey",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_29": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep26.webp",
+            "alt": "The crest beside the donation card",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_30": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep31.webp",
+            "alt": "Love this: the white jersey folded",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_31": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep14.webp",
+            "alt": "The white jersey beside a Palestinian flag",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_32": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep2.webp",
+            "alt": "The back of the white jersey in a mirror",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_33": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep37.webp",
+            "alt": "The white long sleeve jersey, posted from Spain",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_34": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep39.webp",
+            "alt": "The white jersey: absolutely lush",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_35": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep24.webp",
+            "alt": "The jersey in the gym",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_36": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep_20.webp",
+            "alt": "The white jersey worn at home",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_37": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep6.webp",
+            "alt": "Jerseys at a Nottingham student fundraiser",
+            "shape": "st",
+            "row": "2"
+          }
+        },
+        "item_38": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rep41.webp",
+            "alt": "Two customers in Sri Lanka",
+            "shape": "st",
+            "row": "2"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_17",
+        "item_18",
+        "item_19",
+        "item_20",
+        "item_21",
+        "item_22",
+        "item_23",
+        "item_24",
+        "item_25",
+        "item_26",
+        "item_27",
+        "item_28",
+        "item_29",
+        "item_30",
+        "item_31",
+        "item_32",
+        "item_33",
+        "item_34",
+        "item_35",
+        "item_36",
+        "item_37",
+        "item_38"
+      ],
+      "settings": {
+        "heading": "Out in the world",
+        "link_text": "@therealestguys",
+        "link": "https://www.instagram.com/therealestguys/",
+        "label": "Customer posts from Instagram"
+      }
+    },
+    "reviews": {
+      "type": "trg-quotes",
+      "blocks": {
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "text": "Saving up to buy the dark shirt next as our pickup games need a white shirt and a dark shirt to even out the game",
+            "name": "Paul Jameson"
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "text": "Love it! Great design and material",
+            "name": "Nadia Salameh"
+          }
+        },
+        "review_3": {
+          "type": "review",
+          "settings": {
+            "text": "Great service arrived on time and look fab. Keeping them as Xmas presents",
+            "name": "Anne Russell"
+          }
+        }
+      },
+      "block_order": [
+        "review_1",
+        "review_2",
+        "review_3"
+      ],
+      "settings": {
+        "heading": "What customers say",
+        "wide": false
+      }
+    },
+    "bar": {
+      "type": "trg-bar",
+      "settings": {
+        "text": "Jerseys",
+        "product": "kids-palestine-football-jersey-black",
+        "button": "Shop"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "say",
+    "shop",
+    "meaning",
+    "aid",
+    "pride",
+    "cast",
+    "social",
+    "reviews",
+    "bar"
+  ]
+}

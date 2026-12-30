@@ -1,0 +1,77 @@
+<section class="wrap give2" data-look="ink"><h2>{{ section.settings.heading | escape }}</h2><div>{%- for block in section.blocks -%}{%- assign s = block.settings -%}<article {{ block.shopify_attributes }}>{%- render 'trg-media', image: s.image, asset: s.asset, alt: s.alt, sizes: '(max-width: 720px) 90vw, 40vw' -%}<h3>{{ s.heading | escape }}</h3>{{ s.text }}{%- if s.link != blank and s.link_text != blank -%}<a class="ln" href="{{ s.link }}">{{ s.link_text | escape }}</a>{%- endif -%}</article>{%- endfor -%}</div><div class="note2">{{ section.settings.note }}</div></section>
+
+{% schema %}
+{
+  "name": "TRG charities",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The Charities We Support"
+    },
+    {
+      "type": "richtext",
+      "id": "note",
+      "label": "Note"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "charity",
+      "name": "Charity",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Photo",
+          "info": "Leave empty to use the photo that ships with the theme."
+        },
+        {
+          "type": "text",
+          "id": "asset",
+          "label": "Theme photo name",
+          "info": "Built-in photo, used when no photo is picked."
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Describe the photo"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Name"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text"
+        },
+        {
+          "type": "text",
+          "id": "link_text",
+          "label": "Link text"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "max_blocks": 4,
+  "presets": [
+    {
+      "name": "TRG charities"
+    }
+  ]
+}
+{% endschema %}

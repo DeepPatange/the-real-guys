@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "search": {
+      "type": "trg-search",
+      "settings": {}
+    }
+  },
+  "order": [
+    "search"
+  ]
+}

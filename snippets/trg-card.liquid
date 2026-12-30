@@ -1,0 +1,23 @@
+{%- capture kit -%}{% render 'trg-kit', product: product %}{%- endcapture -%}
+{%- liquid
+  assign k = kit | strip | split: '|'
+  assign id = k[0]
+  assign name = k[1]
+  assign cut = k[2]
+  assign v1 = product.selected_or_first_available_variant
+  assign first_v = product.variants | first
+  assign last_v = product.variants | last
+-%}
+<article data-t="{{ k[3] }}"><a class="pic" href="{{ product.url }}">
+  {%- if id != blank -%}
+    {%- render 'trg-media', asset: id, alt: product.title, sizes: '(max-width: 720px) 50vw, 25vw' -%}
+    {%- if id != 'kid' -%}{%- assign back = id | append: 'b' -%}{%- render 'trg-media', asset: back, alt: '', sizes: '(max-width: 720px) 50vw, 25vw' -%}{%- endif -%}
+  {%- else -%}
+    {%- render 'trg-media', image: product.featured_image, alt: product.title, sizes: '(max-width: 720px) 50vw, 25vw' -%}
+  {%- endif -%}
+  </a>
+  {%- if product.available -%}<button class="add" aria-expanded="false" aria-controls="sz-{{ section_id }}-{{ product.id }}" aria-label="Choose a size: {{ name }}{% if cut != blank %}, {{ cut | downcase }}{% endif %}">{% render 'trg-icon', name: 'plus' %}</button>{%- endif -%}
+  <div class="inf"><h3><a href="{{ product.url }}">{{ name }}</a></h3><p>{{ cut }}{% if id != 'kid' %}<span class="rng">{% if cut != blank %}, {% endif %}{% render 'trg-size', variant: first_v %}–{% render 'trg-size', variant: last_v %}</span>{% endif %}</p><p class="p">{% if product.available %}{% render 'trg-price', price: v1.price, was: v1.compare_at_price %}{% else %}Sold out{% endif %}</p></div>
+  <div class="sz" id="sz-{{ section_id }}-{{ product.id }}" aria-label="Add a size to the basket">
+    {%- for v in product.variants -%}{%- if v.available -%}<a href="{{ product.url }}?variant={{ v.id }}" data-add="{{ v.id }}">{% render 'trg-size', variant: v %}</a>{%- endif -%}{%- endfor -%}
+  </div></article>

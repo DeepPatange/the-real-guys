@@ -1,0 +1,25 @@
+{%- comment -%}
+  One photo or silent clip. A picture or video chosen in the theme editor wins; otherwise the file that ships with the theme is used.
+  image, video: from pickers   asset, clip: theme file names without "trg-" or extension
+  alt, load ('lazy' or 'eager'), sizes, cls
+{%- endcomment -%}
+{%- liquid
+  assign load = load | default: 'lazy'
+  assign sizes = sizes | default: '(max-width: 720px) 80vw, 33vw'
+-%}
+{%- if video != blank -%}
+  {%- assign mp4 = video.sources | where: 'format', 'mp4' | last -%}
+  <video muted loop playsinline preload="none" poster="{{ video.preview_image | image_url: width: 640 }}" src="{{ mp4.url }}" aria-label="{{ alt | escape }}"></video>
+{%- elsif image != blank -%}
+  {%- assign alt = alt | default: image.alt -%}
+  <img src="{{ image | image_url: width: 1200 }}" srcset="{{ image | image_url: width: 400 }} 400w, {{ image | image_url: width: 640 }} 640w, {{ image | image_url: width: 1200 }} 1200w" sizes="{{ sizes }}" width="{{ image.width }}" height="{{ image.height }}" alt="{{ alt | escape }}" {% if load == 'eager' %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async"{% if cls != blank %} class="{{ cls }}"{% endif %}>
+{%- elsif clip != blank -%}
+  {%- assign p = 'trg-' | append: clip | append: '-s.webp' -%}
+  {%- assign f = 'trg-' | append: clip | append: '.mp4' -%}
+  <video muted loop playsinline preload="none" poster="{{ p | asset_url }}" src="{{ f | asset_url }}" aria-label="{{ alt | escape }}"></video>
+{%- elsif asset != blank -%}
+  {%- assign f = 'trg-' | append: asset | append: '.webp' -%}
+  {%- assign s = 'trg-' | append: asset | append: '-s.webp' -%}
+  {%- capture dims -%}{% render 'trg-dims', asset: asset %}{%- endcapture -%}{%- assign wh = dims | strip | split: '|' -%}
+  <img src="{{ f | asset_url }}" srcset="{{ s | asset_url }} 640w, {% if asset contains 'hero-' %}{{ f | replace: '.webp', '-900.webp' | asset_url }} 900w, {% endif %}{{ f | asset_url }} {{ wh[0] | default: 1200 }}w" sizes="{{ sizes }}" width="{{ wh[0] | default: 1200 }}" height="{{ wh[1] | default: 1200 }}" alt="{{ alt | escape }}" {% if load == 'eager' %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async"{% if cls != blank %} class="{{ cls }}"{% endif %}>
+{%- endif -%}

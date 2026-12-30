@@ -1,0 +1,19 @@
+<section class="wrap srch" data-look="ink">{% render 'trg-crumb', here: 'Search' %}<h1>Search</h1><form action="{{ routes.search_url }}" role="search"><label class="vh" for="q">Search jerseys, stories and help</label><input id="q" name="q" type="search" value="{{ search.terms | escape }}" placeholder="Jerseys, stories and help"><button class="btn">Search</button></form><div class="found" aria-live="polite">
+{%- if search.performed -%}{%- paginate search.results by 24 -%}
+  {%- if search.results_count == 0 -%}<p class="lg">Nothing found for “{{ search.terms | escape }}”. Try “black”, “kids” or “keffiyeh”.</p>{%- else -%}
+  {%- assign kinds = 'product,article,page' | split: ',' -%}{%- for type in kinds -%}{%- capture hits -%}{%- for item in search.results -%}
+    {%- if item.object_type == type -%}<li><a href="{{ item.url }}">{%- if item.object_type == 'product' and item.featured_image -%}<img src="{{ item.featured_image | image_url: width: 200 }}" alt="" width="100" height="100" loading="lazy">{%- elsif item.object_type == 'article' and item.image -%}<img src="{{ item.image | image_url: width: 200 }}" alt="" width="100" height="100" loading="lazy">{%- endif -%}<span>{{ item.title | escape }}</span></a></li>{%- endif -%}
+  {%- endfor -%}{%- endcapture -%}{%- if hits != blank -%}<h2>{% case type %}{% when 'product' %}Jerseys{% when 'article' %}Stories{% else %}Pages{% endcase %}</h2><ul>{{ hits }}</ul>{%- endif -%}{%- endfor -%}{%- endif -%}
+  {%- render 'trg-pages', paginate: paginate -%}{%- endpaginate -%}{%- endif -%}</div></section>
+
+{% schema %}
+{
+  "name": "TRG search",
+  "settings": [],
+  "enabled_on": {
+    "templates": [
+      "search"
+    ]
+  }
+}
+{% endschema %}

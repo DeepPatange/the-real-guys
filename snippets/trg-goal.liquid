@@ -1,0 +1,20 @@
+{%- comment -%} Progress towards the next donation goal. part: 'pct' prints only the percentage. {%- endcomment -%}
+{%- capture n -%}{% render 'trg-total', format: 'number' %}{%- endcapture -%}
+{%- liquid
+  assign n = n | plus: 0
+  assign goal = settings.trg_goal | default: 30000
+  assign pct = n | times: 100.0 | divided_by: goal | round | at_most: 100
+  assign left = goal | minus: n | at_least: 0
+  assign left_a = left | divided_by: 1000
+  assign left_b = left | modulo: 1000
+  assign goal_a = goal | divided_by: 1000
+  assign goal_b = goal | modulo: 1000 | prepend: '000' | slice: -3, 3
+  if left_a > 0
+    assign left_b = left_b | prepend: '000' | slice: -3, 3 | prepend: ',' | prepend: left_a
+  endif
+-%}
+{%- if part == 'pct' -%}
+  {{- pct -}}
+{%- else -%}
+  <div class="track"><i style="--p:{{ pct }}%"></i></div><p class="tg"><span>£{{ left_b }} to go</span><span>Goal £{{ goal_a }},{{ goal_b }}</span></p>
+{%- endif -%}

@@ -1,0 +1,17 @@
+{%- if blog.comments_enabled? -%}
+<section class="wrap cmts" id="comments">
+  {%- if article.comments_count > 0 -%}<h2>{{ article.comments_count }} {{ article.comments_count | pluralize: 'comment', 'comments' }}</h2>
+    {%- for c in article.comments -%}<article><div class="rich">{{ c.content }}</div><p class="fine">{{ c.author | escape }}, {{ c.created_at | date: '%-d %B %Y' }}</p></article>{%- endfor -%}
+  {%- endif -%}
+  <h2>Leave a comment</h2>
+  {%- form 'new_comment', article, class: 'ask' -%}
+    {%- if form.posted_successfully? -%}<p role="status">{% if blog.moderated? %}Thank you. Your comment will appear once we’ve checked it.{% else %}Thank you. Your comment is live.{% endif %}</p>{%- endif -%}
+    {%- if form.errors -%}<div role="alert">{{ form.errors | default_errors }}</div>{%- endif -%}
+    <label>Your name<input name="comment[author]" autocomplete="name" value="{{ form.author }}" required></label>
+    <label>Email address<input type="email" name="comment[email]" autocomplete="email" value="{{ form.email }}" required></label>
+    <label>Comment<textarea name="comment[body]" rows="5" required>{{ form.body }}</textarea></label>
+    {%- if blog.moderated? -%}<p class="fine">Comments are checked before they are published.</p>{%- endif -%}
+    <button class="btn">Post comment</button>
+  {%- endform -%}
+</section>
+{%- endif -%}

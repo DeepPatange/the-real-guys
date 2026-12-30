@@ -1,0 +1,108 @@
+{%- capture kit -%}{% if product %}{% render 'trg-kit', product: product %}{% endif %}{%- endcapture -%}{%- assign k = kit | strip | split: '|' | first -%}
+<section class="mean" id="mean" data-look="leaf"><div class="view">
+  {%- for block in section.blocks -%}{%- liquid
+    assign a = block.settings.asset
+    if k != blank and block.settings.part != blank
+      assign a = 'p-' | append: k | append: '-' | append: block.settings.part
+    endif
+    assign c = ''
+    if forloop.first
+      assign c = 'on'
+    endif
+  -%}{%- render 'trg-media', image: block.settings.image, asset: a, alt: block.settings.alt, cls: c, sizes: '(max-width: 720px) 1px, 50vw' -%}{%- endfor -%}</div>
+  <div class="tx"><h2>{{ section.settings.heading | escape }}</h2><ol>{%- for block in section.blocks -%}{%- liquid
+    assign a = block.settings.asset
+    if k != blank and block.settings.part != blank
+      assign a = 'p-' | append: k | append: '-' | append: block.settings.part
+    endif
+  -%}<li{% if forloop.first %} class="now"{% endif %} {{ block.shopify_attributes }}><h3>{{ block.settings.title | escape }}</h3><div><p>{{ block.settings.text | escape }}</p>{%- render 'trg-media', image: block.settings.image, asset: a, alt: block.settings.alt, sizes: '78vw' -%}</div></li>{%- endfor -%}</ol></div>
+</section>
+
+{% schema %}
+{
+  "name": "TRG design meaning",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Some jerseys represent a team. This one represents a people."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "point",
+      "name": "Point",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Photo",
+          "info": "Leave empty to use the photo that ships with the theme."
+        },
+        {
+          "type": "text",
+          "id": "asset",
+          "label": "Theme photo name",
+          "info": "Built-in photo, used when no photo is picked."
+        },
+        {
+          "type": "select",
+          "id": "part",
+          "label": "On a product page, show that jersey’s",
+          "default": "",
+          "options": [
+            {
+              "value": "",
+              "label": "Same photo"
+            },
+            {
+              "value": "wordsq",
+              "label": "Calligraphy"
+            },
+            {
+              "value": "sleeve",
+              "label": "Sleeve"
+            },
+            {
+              "value": "crest",
+              "label": "Crest"
+            },
+            {
+              "value": "back",
+              "label": "Back"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Describe the photo"
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "max_blocks": 5,
+  "presets": [
+    {
+      "name": "TRG design meaning"
+    }
+  ]
+}
+{% endschema %}

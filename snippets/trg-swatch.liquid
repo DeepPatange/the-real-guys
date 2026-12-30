@@ -1,0 +1,3 @@
+{%- comment -%} Link to the same jersey in another colour (part: 1) or sleeve (part: 2) {%- endcomment -%}
+{%- if p != blank -%}{%- capture kit -%}{% render 'trg-kit', product: p %}{%- endcapture -%}{%- assign k = kit | strip | split: '|' -%}
+<a href="{{ p.url }}"{% if p.id == now.id %} aria-current="true"{% endif %}>{%- render 'trg-media', asset: k[0], alt: '', load: 'lazy', sizes: '80px' -%}<span>{% if part == 1 %}{{ k[1] }}{% else %}{{ k[2] | split: ' ' | first }}{% endif %}</span></a>{%- endif -%}

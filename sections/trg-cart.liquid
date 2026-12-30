@@ -1,0 +1,16 @@
+<section class="wrap cartp" data-look="ink">{% render 'trg-crumb', here: 'Basket' %}<h1>Your basket</h1><div data-basket>
+{%- if cart.item_count > 0 -%}<ul>{%- for item in cart.items -%}<li><a href="{{ item.url }}">{%- render 'trg-media', image: item.image, alt: '', sizes: '120px' -%}</a><div><a href="{{ item.url }}"><b>{{ item.product.title | escape }}</b></a><p>{{ item.variant.title | escape }} × {{ item.quantity }}</p></div><p class="lp2">{{ item.final_line_price | money }}</p></li>{%- endfor -%}</ul><form action="{{ routes.cart_url }}" method="post" class="sumb"><p class="t"><span>Total</span><span>{{ cart.total_price | money }}</span></p><button class="btn" name="checkout">Check out</button></form>
+{%- else -%}<div class="none"><p>Your basket is empty.</p><a class="btn" href="{{ settings.trg_shop.url }}">Shop jerseys</a></div>{%- endif -%}</div>
+{%- if additional_checkout_buttons and cart.item_count > 0 -%}<div class="fast">{{ content_for_additional_checkout_buttons }}</div>{%- endif -%}</section>
+
+{% schema %}
+{
+  "name": "TRG basket page",
+  "settings": [],
+  "enabled_on": {
+    "templates": [
+      "cart"
+    ]
+  }
+}
+{% endschema %}

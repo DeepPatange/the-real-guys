@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "missing": {
+      "type": "trg-missing",
+      "settings": {
+        "collection": "palestine-charity-jerseys"
+      }
+    }
+  },
+  "order": [
+    "missing"
+  ]
+}

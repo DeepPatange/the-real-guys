@@ -1,0 +1,20 @@
+{%- comment -%} One line-icon set. Usage: {% render 'trg-icon', name: 'heart' %} {%- endcomment -%}
+<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {%- case name -%}
+    {%- when 'star' -%}<path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1L3.200 9.600l6.100-.800z" fill="currentColor"/>
+    {%- when 'heart' -%}<path d="M12 20S3.500 15 3.500 8.900A4.600 4.600 0 0 1 12 6.500a4.600 4.600 0 0 1 8.500 2.400C20.500 15 12 20 12 20z"/>
+    {%- when 'truck' -%}<path d="M2.500 6h11.500v10.500H2.500zM14 10h4l3.500 3.500v3H14"/><circle cx="7" cy="17.500" r="2"/><circle cx="17.500" cy="17.500" r="2"/>
+    {%- when 'back' -%}<path d="M8 5 3.500 9.500 8 14M4 9.500h10a5.500 5.500 0 0 1 0 11H8"/>
+    {%- when 'bag' -%}<path d="M5 8h14l1 12.500H4zM8.500 8V7a3.500 3.500 0 0 1 7 0v1"/>
+    {%- when 'search' -%}<circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/>
+    {%- when 'plus' -%}<path d="M12 5v14M5 12h14"/>
+    {%- when 'play' -%}<path d="M8 5.500v13l10.500-6.500z" fill="currentColor"/>
+    {%- when 'hold' -%}<path d="M8.500 5.500v13M15.500 5.500v13"/>
+    {%- when 'lock' -%}<path d="M5.500 10.500h13v9.500h-13zM8.500 10.500V8a3.500 3.500 0 0 1 7 0v2.500"/>
+    {%- when 'globe' -%}<circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c3 2.500 3 14.500 0 17-3-2.500-3-14.500 0-17z"/>
+    {%- when 'ruler' -%}<path d="M3 8.500h18v7H3zM7 8.500v3M11 8.500v4M15 8.500v3M19 8.500v3"/>
+    {%- when 'leaf' -%}<path d="M20 4C12.500 4 7 8 7 14.500V17h2.500C16 17 20 11.500 20 4zM4 20 14 10"/>
+    {%- when 'shirt' -%}<path d="M8.500 3.500 3 6.500l1.800 5L7 11v9.500h10V11l2.200.5 1.800-5-5.500-3c-.8 1.600-2 2.300-3.500 2.300s-2.700-.7-3.500-2.300z"/>
+    {%- when 'wash' -%}<path d="M3 7l2 13h14l2-13M4 11c1.800 1.600 3.500 1.600 5.300 0 1.800-1.600 3.600-1.600 5.400 0 1.800 1.600 3.500 1.600 5.300 0"/>
+  {%- endcase -%}
+</svg>

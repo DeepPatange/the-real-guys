@@ -1,0 +1,454 @@
+{
+  "sections": {
+    "open": {
+      "type": "trg-opening",
+      "settings": {
+        "heading": "Anyone can talk about Palestine. We decided to do something.",
+        "asset": "g-jul-7",
+        "alt": "People collecting clean water from a TRG and Al-Qulub Trust tanker in North Gaza",
+        "caption": "Clean water, North Gaza, July 2025"
+      }
+    },
+    "start": {
+      "type": "trg-text",
+      "settings": {
+        "heading": "In November 2024, we set out to build something honest.",
+        "text": "<p>Something honest, practical, and meaningful: a platform where support could be transformed into real help for people living through crisis.</p><p>From the very start, our focus has been Palestine. Families there continue to face displacement, shortages of basic necessities, and long-term instability. We felt a responsibility to act in a way that was transparent, respectful, and genuinely useful, rather than symbolic or temporary.</p><p>To understand the history behind the crisis, read <a href=\"/blogs/news/nakba-day-what-happened-in-1948-and-why-it-still-matters-today\">Nakba Day: What Happened in 1948 and Why It Still Matters Today</a>.</p>",
+        "style": "chap",
+        "lead": false
+      }
+    },
+    "why": {
+      "type": "trg-pair",
+      "settings": {
+        "style": "",
+        "heading": "Why We Chose Football Jerseys for Palestine",
+        "text": "<p>A jersey belongs to everyone. It crosses borders, cultures, and beliefs and that’s exactly why we chose it. Worn with pride, noticed in public, asked about. A simple piece of clothing that could carry Palestinian identity visually, through the colours, the details, the history woven into every design.</p><p>When someone wears a TRG jersey, they are not just wearing clothing. They are carrying a message of solidarity and awareness into everyday spaces.</p>",
+        "link_text": "Read about the symbolism behind the jersey",
+        "link": "/blogs/news/what-is-the-keffiyeh-pattern-history-meaning",
+        "asset": "d-sleeves",
+        "alt": "Red and green lattice sleeves on a hanger"
+      }
+    },
+    "since": {
+      "type": "trg-text",
+      "settings": {
+        "heading": "Since Day One",
+        "text": "<p>What began as a small initiative quickly gained momentum through community support. From day one, we made one clear commitment: 100% of profits are donated to humanitarian aid in Palestine through trusted charities.</p><p>Powered by volunteers, since November 2024 that commitment has delivered real results. We set an initial goal of £10,000. We didn’t just hit it, we’ve more than doubled it, and the support has never stopped.</p><p>That incredible response confirmed what we always believed: when people are given a clear, honest way to help, they show up. And they keep showing up. Our purpose hasn’t changed, and it never will.</p>",
+        "style": "chap",
+        "lead": false
+      }
+    },
+    "aid": {
+      "type": "trg-aid",
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/aid12.webp",
+            "film_asset": "f-formula",
+            "film_length": "0:37",
+            "title": "Baby formula",
+            "place": "North Gaza, September 2025",
+            "shape": "sq",
+            "row": "1"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jul-1",
+            "alt": "A volunteer beside water tanks under a TRG and Al-Qulub Trust banner",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "asset": "g-oct-3",
+            "alt": "A baker pulling flatbread from the oven",
+            "title": "Bread",
+            "place": "Khan Yunis, October 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "asset": "g-nov-2",
+            "alt": "A volunteer smiling as he serves a hot meal",
+            "title": "Soup kitchen",
+            "place": "South Gaza, November 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_5": {
+          "type": "item",
+          "settings": {
+            "asset": "g-med-1",
+            "alt": "A volunteer beside rows of red medical kits",
+            "title": "Medical relief",
+            "place": "Gaza, 2026",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_6": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jul-4",
+            "alt": "A boy carrying a full water container on his shoulder",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_7": {
+          "type": "item",
+          "settings": {
+            "clip": "v-walk",
+            "alt": "People carrying water between tents",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "wide",
+            "row": "1"
+          }
+        },
+        "item_8": {
+          "type": "item",
+          "settings": {
+            "asset": "g-dec-2",
+            "alt": "People gathering round a water truck",
+            "title": "Clean water",
+            "place": "Gaza, December 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_9": {
+          "type": "item",
+          "settings": {
+            "asset": "g-oct-4",
+            "alt": "A girl smiling with bags of bread",
+            "title": "Bread",
+            "place": "Khan Yunis, October 2025",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_10": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jan-4",
+            "alt": "A family receiving a new tent",
+            "title": "Emergency response",
+            "place": "Gaza, January 2026",
+            "shape": "",
+            "row": "1"
+          }
+        },
+        "item_11": {
+          "type": "item",
+          "settings": {
+            "clip": "v-fill",
+            "alt": "Clean water filling a tank",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "wide",
+            "row": "1"
+          }
+        },
+        "item_12": {
+          "type": "item",
+          "settings": {
+            "clip": "v-pour",
+            "alt": "Water pouring into a bucket",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "wide",
+            "row": "2"
+          }
+        },
+        "item_13": {
+          "type": "item",
+          "settings": {
+            "asset": "g-oct-1",
+            "alt": "Two volunteers shaping dough",
+            "title": "Bread",
+            "place": "Khan Yunis, October 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_14": {
+          "type": "item",
+          "settings": {
+            "asset": "g-med-4",
+            "alt": "Bandages and supplies inside an open kit",
+            "title": "Medical relief",
+            "place": "Gaza, 2026",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_15": {
+          "type": "item",
+          "settings": {
+            "asset": "g-nov-1",
+            "alt": "Steaming pots behind bags of food",
+            "title": "Soup kitchen",
+            "place": "South Gaza, November 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_16": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jul-6",
+            "alt": "Families filling containers at a water truck",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_17": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/aid3.webp",
+            "film_asset": "f-eid",
+            "film_length": "0:55",
+            "title": "Eid fun day",
+            "place": "Gaza",
+            "shape": "sq",
+            "row": "2"
+          }
+        },
+        "item_18": {
+          "type": "item",
+          "settings": {
+            "asset": "g-dec-3",
+            "alt": "Hoses running from water tanks on a truck",
+            "title": "Clean water",
+            "place": "Gaza, December 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_19": {
+          "type": "item",
+          "settings": {
+            "asset": "g-oct-2",
+            "alt": "Bags of bread stacked for delivery",
+            "title": "Bread",
+            "place": "Khan Yunis, October 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_20": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jan-2",
+            "alt": "Packs of winter clothes and shoes",
+            "title": "Emergency response",
+            "place": "Gaza, January 2026",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_21": {
+          "type": "item",
+          "settings": {
+            "clip": "v-buckets",
+            "alt": "Buckets being filled with clean water",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "wide",
+            "row": "2"
+          }
+        },
+        "item_22": {
+          "type": "item",
+          "settings": {
+            "asset": "g-nov-3",
+            "alt": "Volunteers filling bowls for a queue of people",
+            "title": "Soup kitchen",
+            "place": "South Gaza, November 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_23": {
+          "type": "item",
+          "settings": {
+            "asset": "g-med-5",
+            "alt": "Medical kits loaded into a car",
+            "title": "Medical relief",
+            "place": "Gaza, 2026",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_24": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jul-3",
+            "alt": "Hands filling a jerrycan",
+            "title": "Clean water",
+            "place": "North Gaza, July 2025",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_25": {
+          "type": "item",
+          "settings": {
+            "asset": "g-jan-3",
+            "alt": "Emergency vouchers being handed over",
+            "title": "Emergency response",
+            "place": "Gaza, January 2026",
+            "shape": "",
+            "row": "2"
+          }
+        },
+        "item_26": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/aid9.webp",
+            "alt": "A mother holding her baby and a tin of formula",
+            "title": "Baby formula",
+            "place": "North Gaza, September 2025",
+            "shape": "sq",
+            "row": "2"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_17",
+        "item_18",
+        "item_19",
+        "item_20",
+        "item_21",
+        "item_22",
+        "item_23",
+        "item_24",
+        "item_25",
+        "item_26"
+      ],
+      "settings": {
+        "total": true,
+        "heading": "donated to date",
+        "label": "Aid delivered, photos and films",
+        "link_text": "Our impact",
+        "link": "/pages/impact"
+      }
+    },
+    "cinema": {
+      "type": "trg-pair",
+      "settings": {
+        "style": "rust",
+        "heading": "Cinema for Gaza",
+        "text": "<p>In October 2025, The Real Guys were invited to Cinema for Gaza at the Troxy, London, an evening that raised £80,000 for the people of Gaza. The Palestine jersey was worn on stage by Aiysha Hart, Asim Chaudhry, Himesh Patel, Mawaan Rizwan and Susan Wokoma.</p>",
+        "link_text": "Read the story",
+        "link": "/pages/cinema-for-gaza",
+        "asset": "c-aiysha2",
+        "alt": "Aiysha Hart in the white long sleeve jersey"
+      }
+    },
+    "promise": {
+      "type": "trg-text",
+      "settings": {
+        "heading": "Our Promise to You",
+        "text": "<p>Your jersey is tracked to your door. Its impact is tracked too.</p><p>We track every parcel from dispatch to delivery. We also keep donation records and share proof of how profits from your purchase help fund humanitarian aid in Palestine, so you can feel reassured that your support is going where you intended it to go. Read our <a href=\"/pages/charity-commitment\">charity commitment</a>.</p><p>Because if you trust us with your purchase, we believe you deserve to see its impact.</p>",
+        "style": "chap",
+        "lead": true
+      }
+    },
+    "wider": {
+      "type": "trg-text",
+      "settings": {
+        "heading": "Part of a Wider Movement",
+        "text": "<p>As The Real Guys has grown, so has the community around the cause. TRG is now part of Apartheid-Free Communities, a global network committed to freedom, justice and equality for Palestinians and all people.</p><p>This sits alongside our founding commitment that 100% of profits from our <a href=\"/collections/palestine-charity-jerseys\">Palestine football jerseys</a> are donated to humanitarian aid for Palestinian families.</p>",
+        "style": "chap",
+        "lead": false,
+        "link_text": "Read our Apartheid-Free Communities story",
+        "link": "/blogs/news/the-real-guys-joins-apartheid-free-communities"
+      }
+    },
+    "partners": {
+      "type": "trg-partners",
+      "blocks": {
+        "network_1": {
+          "type": "network",
+          "settings": {
+            "image": "shopify://shop_images/The_Real_Guys_Apartheid-Free_Communities.webp",
+            "alt": "The Real Guys and Apartheid-Free Communities",
+            "heading": "Part of Apartheid-Free Communities",
+            "text": "<p>The Real Guys is part of Apartheid-Free Communities, a global network of organisations and communities committed to freedom, justice and equality for Palestinians and all people. Joining strengthens our commitment and connects TRG with a growing international community committed to those same principles.</p>",
+            "link_text": "Read the full story",
+            "link": "/blogs/news/the-real-guys-joins-apartheid-free-communities"
+          }
+        },
+        "network_2": {
+          "type": "network",
+          "settings": {
+            "image": "shopify://shop_images/Free-Palestine-Australia-Logo.webp",
+            "alt": "Free Palestine Australia",
+            "heading": "Listed with Free Palestine Australia",
+            "text": "<p>The Real Guys is listed on Free Palestine Australia’s Boycott Alternatives directory, a community-built initiative helping people discover businesses they can support. Like The Real Guys, Free Palestine Australia is volunteer-run, with its directory shaped and expanded by the community.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "network_1",
+        "network_2"
+      ],
+      "settings": {}
+    },
+    "band": {
+      "type": "trg-band",
+      "settings": {
+        "heading": "Wear it. Make a difference.",
+        "text": "<p>100% of profits from all jersey sales are donated to humanitarian aid for Palestinian families.</p>",
+        "link_text": "Shop jerseys",
+        "link": "/collections/palestine-charity-jerseys"
+      }
+    }
+  },
+  "order": [
+    "open",
+    "start",
+    "why",
+    "since",
+    "aid",
+    "cinema",
+    "promise",
+    "wider",
+    "partners",
+    "band"
+  ]
+}

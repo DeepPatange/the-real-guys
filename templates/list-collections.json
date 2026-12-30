@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "shop": {
+      "type": "trg-shop",
+      "settings": {
+        "collection": "palestine-charity-jerseys",
+        "heading": "Palestine football jerseys that help fund real aid.",
+        "style": "plp",
+        "save": true
+      }
+    }
+  },
+  "order": [
+    "shop"
+  ]
+}

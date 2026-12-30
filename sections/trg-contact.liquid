@@ -1,0 +1,64 @@
+{%- assign s = section.settings -%}
+<section class="split plain" data-look="ink"><div>{% render 'trg-crumb', here: page.title %}<h1>{{ s.heading | escape }}</h1>{%- if s.lead != blank -%}<p class="lg">{{ s.lead | escape }}</p>{%- endif -%}{{ s.text }}<p><a class="mail" href="mailto:{{ s.email }}">{{ s.email }}</a></p>{{ s.text2 }}</div>
+{%- form 'contact', class: 'ask big2', id: 'contact-form' -%}<h2>{{ s.form_heading | escape }}</h2>
+  {%- if form.posted_successfully? -%}<p class="lg" role="status">Thank you. Your message has been sent and we’ll reply as soon as we can.</p>
+  {%- else -%}
+  {%- if form.errors -%}<div role="alert">{{ form.errors | default_errors }}</div>{%- endif -%}
+  <fieldset class="abt"><legend>What’s it about?</legend>
+    {%- assign topics = 'My order|Sizing|Returns|Donations|Something else' | split: '|' -%}
+    {%- for t in topics -%}<label><input type="radio" name="contact[topic]" value="{{ t }}"{% if t == 'My order' or t == 'Returns' %} data-order{% endif %}><span>{{ t }}</span></label>{%- endfor -%}</fieldset>
+  <label class="all ord"><span>Order number <i>if you have it</i></span><input name="contact[order number]" autocomplete="off"></label>
+  <label>Your name<input name="contact[name]" autocomplete="name" value="{{ form.name }}" required></label><label>Email address<input type="email" name="contact[email]" autocomplete="email" value="{{ form.email }}" required></label><label class="all">Message<textarea name="contact[body]" rows="5" required>{{ form.body }}</textarea></label><label class="all"><span>Phone number <i>optional</i></span><input type="tel" name="contact[phone]" autocomplete="tel" value="{{ form.phone }}"></label><button class="btn">Send message</button>{%- endif -%}
+{%- endform -%}</section>
+
+{% schema %}
+{
+  "name": "TRG contact",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Page heading",
+      "default": "Get in Touch"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Opening line"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "text",
+      "id": "email",
+      "label": "Email address",
+      "default": "enquiries@therealguys.com"
+    },
+    {
+      "type": "richtext",
+      "id": "text2",
+      "label": "Text under the email"
+    },
+    {
+      "type": "text",
+      "id": "form_heading",
+      "label": "Form heading",
+      "default": "Send us a message"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "TRG contact"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,21 @@
+{
+  "sections": {
+    "article": {
+      "type": "trg-article",
+      "settings": {}
+    },
+    "band": {
+      "type": "trg-band",
+      "settings": {
+        "heading": "Wear it. Make a difference.",
+        "text": "<p>100% of profits from all jersey sales are donated to humanitarian aid for Palestinian families.</p>",
+        "link_text": "Shop jerseys",
+        "link": "/collections/palestine-charity-jerseys"
+      }
+    }
+  },
+  "order": [
+    "article",
+    "band"
+  ]
+}

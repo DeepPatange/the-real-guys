@@ -1,0 +1,167 @@
+{
+  "sections": {
+    "faq": {
+      "type": "trg-faq",
+      "blocks": {
+        "topic_1": {
+          "type": "topic",
+          "settings": {
+            "title": "Our Cause & Charity"
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "title": "How much of my purchase goes to charity?",
+            "text": "<p><strong>100% of profits</strong> are donated directly to humanitarian causes in Palestine. Every purchase you make, after covering essential costs like production, shipping, and marketing, goes entirely to families in need. We work entirely as volunteers and don't take a salary from product sales. Commerce is our tool for change.</p><p><em>Want to see exactly where your money goes?</em></p><p><a href=\"/pages/impact\"><strong>View our impact → </strong></a></p><p><a href=\"/pages/our-story\">View Our Story</a></p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "title": "Which charities do you support?",
+            "text": "<p>At the moment we work with two trusted, established <strong>charities</strong> who are actively delivering aid on the ground:</p><p><a href=\"https://www.map.org.uk/\"><strong>Medical Aid for Palestinians (MAP)</strong></a> providing life-saving medical care, mental health support, and emergency relief to Palestinians.</p><p><a href=\"https://alqulubtrust.org/\"><strong>Al-Qulub Trust</strong></a> delivering food parcels, clean water, hygiene kits, and emergency relief directly to those most in need.</p><p>In the past we have also donated to UNRWA and PIMA. We continuously assess where funds are needed most to ensure every purchase reaches the people who need it.</p><p><a href=\"/pages/impact\">View our Impact</a></p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "title": "How do I know my money is actually making a difference?",
+            "text": "<p>Transparency is at the heart of everything we do. We publish donation updates regularly on our website and social media, so you can follow the journey from your purchase to real-world impact. Every receipt, every update, every milestone — shared with our community.</p><p><em>Follow our journey:</em><a href=\"https://www.instagram.com/therealestguys\"><strong>Instagram →</strong></a> · <a href=\"/pages/charity-commitment\"><strong>Our Charity Commitment →</strong></a></p>"
+          }
+        },
+        "question_5": {
+          "type": "question",
+          "settings": {
+            "title": "Can I get involved or volunteer with The Real Guys?",
+            "text": "<p>We welcome people who share our mission. If you'd like to contribute beyond purchasing, whether through content creation, community building, or other skills, reach out to us at <a href=\"mailto:enquiries@therealguys.com\">enquiries@therealguys.com</a> and tell us your vision.</p>"
+          }
+        },
+        "topic_6": {
+          "type": "topic",
+          "settings": {
+            "title": "Ordering & Products"
+          }
+        },
+        "question_7": {
+          "type": "question",
+          "settings": {
+            "title": "Can I get a discount for buying multiple jerseys?",
+            "text": "<p><strong>Yes! The more you buy, the more you save, and the more we give.</strong></p><ul><li>2 jerseys: 5% off + free shipping</li><li>3 jerseys: 10% off + free shipping ⭐</li><li>4 jerseys: 15% off + free shipping</li></ul><p>Discounts are applied automatically at checkout.</p><p><em>Ready to order? </em><a href=\"/collections/palestine-charity-jerseys\"><strong>Shop now →</strong></a></p>"
+          }
+        },
+        "question_8": {
+          "type": "question",
+          "settings": {
+            "title": "Can I change or cancel my order after placing it?",
+            "text": "<p>If you need to amend or cancel your order, please contact us <strong>as soon as possible </strong>at <a href=\"mailto:enquiries@therealguys.com\">enquiries@therealguys.com</a>. Once your order has been processed or dispatched, we may not be able to make changes. We'll always do our best to help.</p>"
+          }
+        },
+        "question_9": {
+          "type": "question",
+          "settings": {
+            "title": "What payment methods do you accept?",
+            "text": "<p>We accept all major credit and debit cards, PayPal, Apple Pay and Google Pay. All transactions are fully secure.</p>"
+          }
+        },
+        "topic_10": {
+          "type": "topic",
+          "settings": {
+            "title": "Sizing Guide"
+          }
+        },
+        "question_11": {
+          "type": "question",
+          "settings": {
+            "title": "How do I choose the right size?",
+            "html": "<p>Our jerseys are a regular sports fit. Choose your usual size for a comfortable fit, or size up if you prefer a more relaxed fit.</p> ADULT SIZE GUIDE <div><table><thead><tr><th>TRG / International</th><th>EU (DE/FR)</th><th>IT/ES</th></tr></thead><tbody><tr><td>XS</td><td>40–42</td><td>42</td></tr><tr><td>S</td><td>44–46</td><td>46</td></tr><tr><td>M</td><td>48–50</td><td>50</td></tr><tr><td>L</td><td>52–54</td><td>54</td></tr><tr><td>XL</td><td>56–58</td><td>58</td></tr><tr><td>2XL</td><td>60–62</td><td>62</td></tr><tr><td>3XL</td><td>64–66</td><td>66</td></tr></tbody></table></div> KIDS SIZE GUIDE <div><table><thead><tr><th>Size</th><th>Child's Height</th></tr></thead><tbody><tr><td>5–6 years</td><td>111–116 cm</td></tr><tr><td>7–8 years</td><td>117–128 cm</td></tr><tr><td>9–10 years</td><td>129–140 cm</td></tr><tr><td>11–12 years</td><td>141–152 cm</td></tr></tbody></table></div><p>Age and height are approximate guides.</p> 💡 Not sure between two sizes? We recommend sizing up for a more relaxed, jersey-style fit."
+          }
+        },
+        "topic_12": {
+          "type": "topic",
+          "settings": {
+            "title": "Shipping & Delivery"
+          }
+        },
+        "question_13": {
+          "type": "question",
+          "settings": {
+            "title": "Where do you ship to?",
+            "text": "<p>We ship internationally to the UK, EU, GCC countries, the USA, Canada, Australia, and more.<br><br>See the full breakdown of shipping rates and delivery times below.</p>"
+          }
+        },
+        "question_14": {
+          "type": "question",
+          "settings": {
+            "title": "What are your shipping rates and delivery times?",
+            "html": "<p>🚚 <strong>FREE shipping on 2 or more jerseys, including adult and kids' jerseys.</strong><div><table><thead><tr><th>Region</th><th>Standard Rate</th><th>Delivery Time</th></tr></thead><tbody><tr><td>🇬🇧 United Kingdom</td><td>£2.99</td><td>2–3 business days</td></tr><tr><td>🇪🇺 European Union</td><td>€5.00</td><td>5–7 business days</td></tr><tr><td>🇦🇪 UAE</td><td>AED 10.00</td><td>5–7 business days</td></tr><tr><td>🇸🇦 Saudi Arabia</td><td>SAR 20.00</td><td>7–10 business days</td></tr><tr><td>🇶🇦 Qatar</td><td>QAR 30.00</td><td>7–11 business days</td></tr><tr><td>🇰🇼 Kuwait</td><td>US$10.00</td><td>6–11 business days</td></tr><tr><td>🇧🇭 Bahrain</td><td>US$10.00</td><td>6–11 business days</td></tr><tr><td>🇴🇲 Oman</td><td>US$10.00</td><td>6–11 business days</td></tr><tr><td>🇺🇸 United States</td><td>US$5.00</td><td>5–7 business days</td></tr><tr><td>🇨🇦 Canada</td><td>CA$5.00</td><td>5–9 business days</td></tr><tr><td>🇦🇺 Australia</td><td>AU$5.00</td><td>7–11 business days</td></tr><tr><td>🇳🇿 New Zealand</td><td>NZ$5.00</td><td>7–12 business days</td></tr></tbody></table></div> ✓ All international orders are fully tracked. You'll receive tracking details by email once your order is dispatched.</p>"
+          }
+        },
+        "question_15": {
+          "type": "question",
+          "settings": {
+            "title": "Will I have to pay customs or import charges?",
+            "text": "<p>It depends on where you are ordering from. Here is a full breakdown:</p><p><strong>United Kingdom</strong> - No customs charges. VAT is included in your price.</p><p><strong>European Union (all 27 countries)</strong> - VAT is collected at checkout via the IOSS scheme, so no surprise fees on delivery. Please note that from July 2026 a small EU customs fee of approximately €3 per parcel will apply to all imports. This is a new EU-wide rule outside of our control, but we cover this cost so you won't see it on delivery.<br><br></p><p><strong>GCC (UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman)</strong> - All duties and import charges are covered. The price you see is the price you pay.</p><p><strong>USA</strong> - Fully covered. No hidden fees, no surprise charges on delivery.</p><p><strong>Australia</strong> - No customs charges apply.</p><p><strong>Canada</strong> - Import duties are not covered and may be charged by Canadian customs on delivery. We recommend checking your local import rates before ordering.</p><p><strong>Switzerland, Norway and Iceland</strong> - These countries are not part of the EU customs area, so local import charges may apply on delivery.</p><p><strong>Everywhere else</strong> - Local customs charges may apply depending on your country's import rules.</p><p>Not sure about your country? Get in touch at <a href=\"mailto:enquiries@therealguys.com\">enquiries@therealguys.com</a> and we will do our best to help before you order.</p>"
+          }
+        },
+        "question_16": {
+          "type": "question",
+          "settings": {
+            "title": "How do I track my order?",
+            "text": "<p>Once your order is dispatched, you'll receive a confirmation email with your tracking number. UK orders are sent via <strong>Royal Mail Tracked 48</strong>. International orders are sent via express tracked courier services. If you haven't received tracking details within 3 business days of ordering, please contact us at <a href=\"mailto:enquiries@therealguys.com\">enquiries@therealguys.com</a>.</p>"
+          }
+        },
+        "topic_17": {
+          "type": "topic",
+          "settings": {
+            "title": "Returns & Exchanges"
+          }
+        },
+        "question_18": {
+          "type": "question",
+          "settings": {
+            "title": "What is your returns policy?",
+            "text": "<p>We offer a <strong>30-day returns and exchanges policy</strong>. If you're not completely satisfied with your order, contact us within 30 days of receiving it and we'll make it right. Items must be unworn and in their original condition.<br><br>To start a return or exchange, email us at <a href=\"mailto:enquiries@therealguys.com\">enquiries@therealguys.com </a>with your order number and reason.</p>"
+          }
+        },
+        "question_19": {
+          "type": "question",
+          "settings": {
+            "title": "What if my item arrives damaged or incorrect?",
+            "text": "<p>We're sorry if this happens, it's not the standard we hold ourselves to. Please contact us immediately at <a href=\"mailto:enquiries@therealguys.com\">enquiries@therealguys.com</a> with your order number and a photo of the issue. We'll resolve it quickly and make sure you're taken care of.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "topic_1",
+        "question_2",
+        "question_3",
+        "question_4",
+        "question_5",
+        "topic_6",
+        "question_7",
+        "question_8",
+        "question_9",
+        "topic_10",
+        "question_11",
+        "topic_12",
+        "question_13",
+        "question_14",
+        "question_15",
+        "question_16",
+        "topic_17",
+        "question_18",
+        "question_19"
+      ],
+      "settings": {
+        "heading": "Frequently Asked Questions",
+        "text": "<p>Everything you need to know about ordering, shipping, sizing, returns, and our mission.</p>",
+        "end_heading": "Still have a question?",
+        "end_text": "<p>We’re here to help. Email <a href=\"mailto:enquiries@therealguys.com\">enquiries@therealguys.com</a> or <a href=\"/pages/contact\">send us a message</a> and we’ll get back to you as soon as possible.</p>"
+      }
+    }
+  },
+  "order": [
+    "faq"
+  ]
+}

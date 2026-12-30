@@ -1,0 +1,21 @@
+{%- comment -%}
+  The one place the donation total comes from. It reads the same "TRG donation progress" entry as the live
+  site (Content > Metaobjects), and falls back to Theme settings > TRG if that entry is empty.
+  format: 'number' prints 28643, anything else prints 28,643
+{%- endcomment -%}
+{%- liquid
+  assign raw = metaobjects.trg_donation_progress['26-312'].total_donated.value | default: settings.trg_donated
+  assign n = raw | append: '' | remove: ',' | remove: '£' | strip | plus: 0 | floor
+  if format == 'number'
+    echo n
+  else
+    assign big = n | divided_by: 1000
+    assign small = n | modulo: 1000
+    if big > 0
+      assign small = small | prepend: '000' | slice: -3, 3
+      echo big
+      echo ','
+    endif
+    echo small
+  endif
+-%}

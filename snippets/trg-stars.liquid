@@ -1,0 +1,2 @@
+{%- assign n = n | default: 5 -%}
+<p class="stars" role="img" aria-label="{{ n }} out of 5 stars">{% for i in (1..n) %}{% render 'trg-icon', name: 'star' %}{% endfor %}</p>

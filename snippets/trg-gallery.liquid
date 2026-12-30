@@ -1,0 +1,54 @@
+{%- comment -%}
+  The designed photo set for each jersey. A jersey without one, or with the set switched off, shows its own Shopify photos.
+{%- endcomment -%}
+{%- assign set = id -%}{%- unless built_in -%}{%- assign set = '' -%}{%- endunless -%}
+{%- case set -%}
+{%- when 'bss' -%}
+  <figure class="pk one">{%- render 'trg-media', asset: 'p-bss-1', alt: 'The black short sleeve jersey, front', load: 'eager', sizes: '(max-width: 720px) 100vw, 50vw' -%}</figure>
+  <figure class="pk">{%- render 'trg-media', asset: 'p-bss-4', alt: 'The black short sleeve jersey, back', sizes: '(max-width: 720px) 100vw, 33vw' -%}</figure>
+  <figure class="w2 hi">{%- render 'trg-media', asset: 'hero-asim', alt: 'Asim Chaudhry in the black jersey', sizes: '(max-width: 720px) 100vw, 50vw' -%}<figcaption>Asim Chaudhry</figcaption></figure>
+  <figure class="w2 wd">{%- render 'trg-media', asset: 'p-bss-word', alt: 'Falasteen in Arabic calligraphy across the chest', sizes: '(max-width: 720px) 100vw, 50vw' -%}<figcaption><b>Falasteen</b> Palestine, in Arabic calligraphy.</figcaption></figure>
+  <figure class="">{%- render 'trg-media', asset: 'p-bss-crest', alt: 'The TRG crest with a key and the Palestinian flag', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption><b>The key</b> For the homes Palestinians were forced to leave.</figcaption></figure>
+  <figure class="">{%- render 'trg-media', clip: 'v-unbox', alt: 'A black jersey being unpacked', sizes: '(max-width: 720px) 100vw, 33vw' -%}</figure>
+  <figure class="">{%- render 'trg-media', asset: 'k-susan2', alt: 'Susan Wokoma in the black jersey', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption>Susan Wokoma</figcaption></figure>
+  <figure class="">{%- render 'trg-media', asset: 'p-bss-back', alt: 'Palestine and the map on the back', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption><b>The back</b> The map under the name.</figcaption></figure>
+{%- when 'wss' -%}
+  <figure class="pk one">{%- render 'trg-media', asset: 'p-wss-1', alt: 'The white short sleeve jersey, front', load: 'eager', sizes: '(max-width: 720px) 100vw, 50vw' -%}</figure>
+  <figure class="pk">{%- render 'trg-media', asset: 'p-wss-4', alt: 'The white short sleeve jersey, back', sizes: '(max-width: 720px) 100vw, 33vw' -%}</figure>
+  <figure class="w2 hi">{%- render 'trg-media', asset: 'c-himesh', alt: 'Himesh Patel in the white jersey', sizes: '(max-width: 720px) 100vw, 50vw' -%}<figcaption>Himesh Patel</figcaption></figure>
+  <figure class="w2 wd">{%- render 'trg-media', asset: 'p-wss-word', alt: 'Falasteen in Arabic calligraphy across the chest', sizes: '(max-width: 720px) 100vw, 50vw' -%}<figcaption><b>Falasteen</b> Palestine, in Arabic calligraphy.</figcaption></figure>
+  <figure class="">{%- render 'trg-media', asset: 'p-wss-crest', alt: 'The TRG crest with a key and the Palestinian flag', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption><b>The key</b> For the homes Palestinians were forced to leave.</figcaption></figure>
+  <figure class="">{%- render 'trg-media', clip: 'v-male', alt: 'The white short sleeve jersey turning round', sizes: '(max-width: 720px) 100vw, 33vw' -%}</figure>
+  <figure class=""><img src="{{ images['rep43.webp'] | image_url: width: 900 }}" alt="A girl in the white jersey waving a Palestinian flag" width="900" height="1200" loading="lazy" decoding="async"></figure>
+  <figure class="">{%- render 'trg-media', asset: 'p-wss-back', alt: 'Palestine and the map on the back', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption><b>The back</b> The map under the name.</figcaption></figure>
+{%- when 'bls' -%}
+  <figure class="pk one">{%- render 'trg-media', asset: 'p-bls-1', alt: 'The black long sleeve jersey, front', load: 'eager', sizes: '(max-width: 720px) 100vw, 50vw' -%}</figure>
+  <figure class="pk">{%- render 'trg-media', asset: 'p-bls-4', alt: 'The black long sleeve jersey, back', sizes: '(max-width: 720px) 100vw, 33vw' -%}</figure>
+  <figure class="w2 wd">{%- render 'trg-media', asset: 'p-bls-word', alt: 'Falasteen in Arabic calligraphy across the chest', sizes: '(max-width: 720px) 100vw, 50vw' -%}<figcaption><b>Falasteen</b> Palestine, in Arabic calligraphy.</figcaption></figure>
+  <figure class="">{%- render 'trg-media', asset: 'p-bls-crest', alt: 'The TRG crest with a key and the Palestinian flag', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption><b>The key</b> For the homes Palestinians were forced to leave.</figcaption></figure>
+  <figure class="pk">{%- render 'trg-media', asset: 'p-bls-2', alt: 'The black long sleeve jersey from one side', sizes: '(max-width: 720px) 100vw, 33vw' -%}</figure>
+  <figure class="">{%- render 'trg-media', asset: 'p-bls-sleeve', alt: 'Keffiyeh lattice on the sleeve', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption><b>Keffiyeh sleeves</b> Red on one arm, green on the other.</figcaption></figure>
+  <figure class="">{%- render 'trg-media', asset: 'p-bls-back', alt: 'Palestine and the map on the back', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption><b>The back</b> The map under the name.</figcaption></figure>
+{%- when 'wls' -%}
+  <figure class="pk one">{%- render 'trg-media', asset: 'p-wls-1', alt: 'The white long sleeve jersey, front', load: 'eager', sizes: '(max-width: 720px) 100vw, 50vw' -%}</figure>
+  <figure class="pk">{%- render 'trg-media', asset: 'p-wls-4', alt: 'The white long sleeve jersey, back', sizes: '(max-width: 720px) 100vw, 33vw' -%}</figure>
+  <figure class="w2 hi">{%- render 'trg-media', asset: 'hero-aiysha', alt: 'Aiysha Hart in the white long sleeve jersey', sizes: '(max-width: 720px) 100vw, 50vw' -%}<figcaption>Aiysha Hart</figcaption></figure>
+  <figure class="w2 wd">{%- render 'trg-media', asset: 'p-wls-word', alt: 'Falasteen in Arabic calligraphy across the chest', sizes: '(max-width: 720px) 100vw, 50vw' -%}<figcaption><b>Falasteen</b> Palestine, in Arabic calligraphy.</figcaption></figure>
+  <figure class="">{%- render 'trg-media', asset: 'p-wls-crest', alt: 'The TRG crest with a key and the Palestinian flag', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption><b>The key</b> For the homes Palestinians were forced to leave.</figcaption></figure>
+  <figure class="pk">{%- render 'trg-media', asset: 'p-wls-2', alt: 'The white long sleeve jersey from one side', sizes: '(max-width: 720px) 100vw, 33vw' -%}</figure>
+  <figure class="">{%- render 'trg-media', asset: 'k-aiysha3', alt: 'Aiysha Hart, arms folded, in the white long sleeve jersey', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption>Aiysha Hart</figcaption></figure>
+  <figure class="">{%- render 'trg-media', asset: 'p-wls-back', alt: 'Palestine and the map on the back', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption><b>The back</b> The map under the name.</figcaption></figure>
+{%- when 'kid' -%}
+  <figure class="pk one">{%- render 'trg-media', asset: 'p-kid-front', alt: 'Kids’ black Palestine jersey, front', load: 'eager', sizes: '(max-width: 720px) 100vw, 50vw' -%}</figure>
+  <figure class="pk">{%- render 'trg-media', asset: 'p-kid-back', alt: 'Kids’ black Palestine jersey, back', sizes: '(max-width: 720px) 100vw, 33vw' -%}</figure>
+  <figure class="w2">{%- render 'trg-media', asset: 'p-kid-2', alt: 'Kids’ and adult jerseys on hangers', sizes: '(max-width: 720px) 100vw, 50vw' -%}<figcaption><b>Match the grown-ups</b> The same design as the adult black jersey.</figcaption></figure>
+  <figure class="">{%- render 'trg-media', asset: 'p-kid-word', alt: 'Falasteen in Arabic calligraphy', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption><b>Falasteen</b> Palestine, in Arabic calligraphy.</figcaption></figure>
+  <figure class="pk">{%- render 'trg-media', asset: 'p-kid-angle', alt: 'Kids’ black jersey from the side', sizes: '(max-width: 720px) 100vw, 33vw' -%}</figure>
+  <figure class="w2">{%- render 'trg-media', asset: 'p-kid-5', alt: 'A kids’ jersey folded beside an adult jersey', sizes: '(max-width: 720px) 100vw, 50vw' -%}</figure>
+  <figure class="">{%- render 'trg-media', asset: 'p-kid-logo', alt: 'The TRG logo on the breathable fabric', sizes: '(max-width: 720px) 100vw, 33vw' -%}<figcaption><b>Light and breathable</b> Made for active days and play.</figcaption></figure>
+  <figure class="">{%- render 'trg-media', asset: 'p-kid-3', alt: 'Kids’ jersey, front and back', sizes: '(max-width: 720px) 100vw, 33vw' -%}</figure>
+{%- else -%}
+  {%- for m in product.media -%}{%- if m.media_type == 'image' -%}
+  <figure class="pk{% if forloop.first %} one{% endif %}">{%- assign load = 'lazy' -%}{%- if forloop.first -%}{%- assign load = 'eager' -%}{%- endif -%}{%- render 'trg-media', image: m.preview_image, alt: m.alt, load: load, sizes: '(max-width: 720px) 100vw, 33vw' -%}</figure>
+  {%- endif -%}{%- endfor -%}
+{%- endcase -%}

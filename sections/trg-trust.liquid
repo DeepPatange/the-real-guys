@@ -1,0 +1,72 @@
+<ul class="trust">{%- for block in section.blocks -%}<li {{ block.shopify_attributes }}>{% render 'trg-icon', name: block.settings.icon %}
+  {%- if block.settings.icon == 'star' -%}<a href="#reviews"><b>{% render 'trg-rating', part: 'score' %}</b> <span>from {% render 'trg-rating', part: 'count' %} reviews</span></a>
+  {%- else -%}<p><b>{{ block.settings.bold | escape }}</b> <span>{{ block.settings.text | escape }}</span></p>{%- endif -%}</li>{%- endfor -%}</ul>
+
+{% schema %}
+{
+  "name": "TRG trust line",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "point",
+      "name": "Point",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "default": "heart",
+          "options": [
+            {
+              "value": "star",
+              "label": "Star rating"
+            },
+            {
+              "value": "heart",
+              "label": "Heart"
+            },
+            {
+              "value": "truck",
+              "label": "Truck"
+            },
+            {
+              "value": "back",
+              "label": "Returns"
+            },
+            {
+              "value": "globe",
+              "label": "Globe"
+            },
+            {
+              "value": "lock",
+              "label": "Lock"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "bold",
+          "label": "Bold text"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "max_blocks": 4,
+  "presets": [
+    {
+      "name": "TRG trust line"
+    }
+  ]
+}
+{% endschema %}

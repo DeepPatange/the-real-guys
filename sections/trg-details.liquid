@@ -1,0 +1,66 @@
+{%- comment -%} Shown on phones only, on jersey pages {%- endcomment -%}
+{%- capture kit -%}{% render 'trg-kit', product: product %}{%- endcapture -%}{%- assign k = kit | strip | split: '|' -%}{%- assign id = k[0] -%}
+{%- liquid
+  case id
+    when 'wss', 'wls'
+      assign pics = 'word,sleeve,crest' | split: ','
+      assign pre = 'p-' | append: id | append: '-'
+    else
+      assign pics = 'word,sleeves,crest' | split: ','
+      assign pre = 'd-'
+  endcase
+  assign back = id | append: 'b'
+  if id == 'kid'
+    assign back = 'p-kid-back'
+  endif
+-%}
+{%- if id != blank -%}<section class="ph dets" data-look="paper"><h2>{{ section.settings.heading | escape }}</h2><div class="lk4{% if id == 'wss' or id == 'wls' %} pale{% endif %}"><figure>{%- assign f = pre | append: pics[0] -%}{%- render 'trg-media', asset: f, alt: 'Falasteen in Arabic calligraphy across the chest', sizes: '100vw' -%}<figcaption>{{ section.settings.l1 | escape }}</figcaption></figure><figure>{%- assign f = pre | append: pics[1] -%}{%- render 'trg-media', asset: f, alt: 'Keffiyeh lattice on the sleeve', sizes: '50vw' -%}<figcaption>{{ section.settings.l2 | escape }}</figcaption></figure><figure>{%- assign f = pre | append: pics[2] -%}{%- render 'trg-media', asset: f, alt: 'The TRG crest with a key and the Palestinian flag', sizes: '50vw' -%}<figcaption>{{ section.settings.l3 | escape }}</figcaption></figure><figure class="whole">{%- render 'trg-media', asset: back, alt: 'Palestine and the map on the back', sizes: '50vw' -%}<figcaption>{{ section.settings.l4 | escape }}</figcaption></figure></div></section>{%- endif -%}
+
+{% schema %}
+{
+  "name": "TRG phone: details",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The details"
+    },
+    {
+      "type": "text",
+      "id": "l1",
+      "label": "Label 1",
+      "default": "Arabic calligraphy"
+    },
+    {
+      "type": "text",
+      "id": "l2",
+      "label": "Label 2",
+      "default": "Keffiyeh sleeves"
+    },
+    {
+      "type": "text",
+      "id": "l3",
+      "label": "Label 3",
+      "default": "The key crest"
+    },
+    {
+      "type": "text",
+      "id": "l4",
+      "label": "Label 4",
+      "default": "Map of Palestine"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "TRG phone: details"
+    }
+  ]
+}
+{% endschema %}

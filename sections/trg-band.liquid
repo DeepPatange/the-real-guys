@@ -1,0 +1,42 @@
+<section class="band" data-look="leaf"><div class="wrap"><h2>{{ section.settings.heading | escape }}</h2>{{ section.settings.text }}<a class="btn w" href="{{ section.settings.link }}">{{ section.settings.link_text | escape }}</a></div></section>
+
+{% schema %}
+{
+  "name": "TRG shop band",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Wear it. Make a difference."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "<p>100% of profits from all jersey sales are donated to humanitarian aid for Palestinian families.</p>"
+    },
+    {
+      "type": "text",
+      "id": "link_text",
+      "label": "Link text"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "TRG shop band"
+    }
+  ]
+}
+{% endschema %}

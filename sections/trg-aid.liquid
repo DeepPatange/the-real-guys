@@ -1,0 +1,180 @@
+{%- capture total -%}{% render 'trg-total' %}{%- endcapture -%}
+{%- assign s = section.settings -%}{%- assign caps = true -%}
+<section class="aid{% if s.h1 != blank %} first{% endif %}{% if s.total == false %} pays{% endif %}" data-look="red">
+  {%- if s.h1 != blank -%}<div class="wrap">{% render 'trg-crumb', here: page.title %}<h1>{{ s.h1 | escape }}</h1></div>{%- endif -%}
+  {%- if s.total -%}
+  <div class="wrap head"><div><p class="big">£{{ total }}</p><h2>{{ s.heading | escape }}</h2></div><div class="goal">{% render 'trg-goal' %}{%- if s.text != blank -%}<div class="t">{{ s.text }}</div>{%- endif -%}<div class="tools">{%- if section.settings.link != blank and section.settings.link_text != blank -%}<a class="ln" href="{{ section.settings.link }}">{{ section.settings.link_text | escape }}</a>{%- endif -%}{% render 'trg-hold' %}</div></div></div>
+  {%- else -%}
+  <div class="wrap top"><h2 class="h">{{ s.heading | escape }}</h2><div class="tools">{%- if section.settings.link != blank and section.settings.link_text != blank -%}<a class="ln" href="{{ section.settings.link }}">{{ section.settings.link_text | escape }}</a>{%- endif -%}{% render 'trg-hold' %}</div></div>
+  {%- endif -%}
+  {%- for r in (1..2) -%}
+    {%- capture tiles -%}{%- for block in section.blocks -%}{%- assign rn = r | append: '' -%}{%- if block.settings.row == rn -%}{%- render 'trg-item', block: block, cap: caps -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+    {%- if tiles != blank -%}<div class="mq {% if r == 1 %}big1{% else %}small1{% endif %}" data-dir="{% if r == 1 %}1{% else %}-1{% endif %}" tabindex="0" role="region" aria-label="{{ section.settings.label | escape }}{% if r == 2 %}, more{% endif %}"><div class="tr">{{ tiles }}</div></div>{%- endif -%}
+  {%- endfor -%}</section>
+
+{% schema %}
+{
+  "name": "TRG donations",
+  "settings": [
+    {
+      "type": "text",
+      "id": "h1",
+      "label": "Page heading",
+      "info": "Only for the top of a page."
+    },
+    {
+      "type": "checkbox",
+      "id": "total",
+      "label": "Show the donation total and goal",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "donated to humanitarian aid in Palestine"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "text",
+      "id": "link_text",
+      "label": "Link text"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link"
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Name for screen readers",
+      "default": "Aid delivered, photos and films"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Photo or film",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Photo",
+          "info": "Leave empty to use the photo that ships with the theme."
+        },
+        {
+          "type": "text",
+          "id": "asset",
+          "label": "Theme photo name",
+          "info": "Built-in photo, used when no photo is picked."
+        },
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Silent clip"
+        },
+        {
+          "type": "text",
+          "id": "clip",
+          "label": "Theme clip name"
+        },
+        {
+          "type": "video",
+          "id": "film",
+          "label": "Film with sound"
+        },
+        {
+          "type": "text",
+          "id": "film_asset",
+          "label": "Theme film name"
+        },
+        {
+          "type": "text",
+          "id": "film_length",
+          "label": "Film length, such as 0:37"
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Describe the photo"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Caption, bold"
+        },
+        {
+          "type": "text",
+          "id": "place",
+          "label": "Caption, place and date"
+        },
+        {
+          "type": "select",
+          "id": "shape",
+          "label": "Shape",
+          "default": "",
+          "options": [
+            {
+              "value": "",
+              "label": "Landscape"
+            },
+            {
+              "value": "wide",
+              "label": "Wide"
+            },
+            {
+              "value": "sq",
+              "label": "Square"
+            },
+            {
+              "value": "st",
+              "label": "Story, tall"
+            },
+            {
+              "value": "crt",
+              "label": "Clip, tall"
+            },
+            {
+              "value": "ph",
+              "label": "Portrait or landscape photo"
+            }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "row",
+          "label": "Row",
+          "default": "1",
+          "options": [
+            {
+              "value": "1",
+              "label": "First"
+            },
+            {
+              "value": "2",
+              "label": "Second"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "max_blocks": 50,
+  "presets": [
+    {
+      "name": "TRG donations"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,28 @@
+{%- comment -%} Shown on phones only, on jersey pages {%- endcomment -%}
+<section class="helps" data-look="paper" hidden><h2>{{ section.settings.heading | escape }}</h2><div data-help></div></section>
+
+{% schema %}
+{
+  "name": "TRG phone: help",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Help",
+      "info": "On phones the questions from the jersey section move here."
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "TRG phone: help"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,64 @@
+{%- comment -%} Shown on phones only, on jersey pages {%- endcomment -%}
+<section class="ph snaps" data-look="paper"><div class="hd2"><h2>{{ section.settings.heading | escape }}</h2><a class="ln" href="{{ section.settings.link }}">{{ section.settings.link_text | escape }}</a></div><div class="ph5">{%- for block in section.blocks -%}<figure style="--pos:{{ block.settings.pos | default: '50% 50%' }}" {{ block.shopify_attributes }}>{%- render 'trg-media', image: block.settings.image, alt: block.settings.alt, sizes: '50vw' -%}</figure>{%- endfor -%}</div></section>
+
+{% schema %}
+{
+  "name": "TRG phone: photos",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Your photos"
+    },
+    {
+      "type": "text",
+      "id": "link_text",
+      "label": "Link text",
+      "default": "@therealestguys"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "photo",
+      "name": "Photo",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Photo"
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Describe the photo"
+        },
+        {
+          "type": "text",
+          "id": "pos",
+          "label": "Which part to show",
+          "default": "50% 50%",
+          "info": "Across and down, such as 50% 20%."
+        }
+      ]
+    }
+  ],
+  "max_blocks": 5,
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "TRG phone: photos"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,98 @@
+{%- assign words = section.settings.words | split: ',' -%}
+<section class="hero duo" data-look="glass"><h1><span class="vh">{{ section.settings.start | escape }} {{ words[0] | strip | escape }}. </span><span class="hd" aria-hidden="true"><span data-w="{{ section.settings.start | escape }}"></span> <span class="slot">{%- for w in words -%}<b data-w="{{ w | strip | escape }}"{% if forloop.first %} class="on"{% endif %}></b>{%- endfor -%}</span></span>{% if section.settings.message != blank %}<strong>{{ section.settings.message | escape }}</strong>{% endif %} <small>{{ section.settings.line | escape }}</small></h1>
+  {%- for block in section.blocks -%}
+    {%- assign p = block.settings.product -%}
+    {%- capture kit -%}{% render 'trg-kit', product: p %}{%- endcapture -%}{%- assign k = kit | strip | split: '|' -%}
+    <a class="shot" href="{{ p.url }}" {{ block.shopify_attributes }}>
+      {%- assign big = 'trg-' | append: block.settings.asset | append: '.webp' -%}{%- assign mid = 'trg-' | append: block.settings.asset | append: '-900.webp' -%}
+      {%- if block.settings.image != blank -%}{%- render 'trg-media', image: block.settings.image, alt: block.settings.alt, load: 'eager', sizes: '(max-width: 720px) 100vw, 45vw' -%}
+      {%- else -%}<picture><img src="{{ big | asset_url }}" srcset="{{ mid | asset_url }} 900w, {{ big | asset_url }} 1700w" sizes="(max-width: 720px) 100vw, 45vw" width="1700" height="2266" alt="{{ block.settings.alt | escape }}" fetchpriority="{% if forloop.last %}high{% else %}low{% endif %}" decoding="async"></picture>{%- endif -%}
+      {%- if p != blank -%}<span class="tag"><b>{{ k[1] }}{% if k[2] != blank %}, {{ k[2] | downcase }}{% endif %}</b> {{ p.price | money }}</span>{%- endif -%}</a>
+  {%- endfor -%}
+  <a class="btn w go" href="{{ section.settings.link }}">{{ section.settings.button | escape }}</a></section>
+
+{% schema %}
+{
+  "name": "TRG hero",
+  "settings": [
+    {
+      "type": "text",
+      "id": "start",
+      "label": "Headline",
+      "default": "Wear the"
+    },
+    {
+      "type": "text",
+      "id": "words",
+      "label": "Words that change",
+      "default": "cause, hope, story, change",
+      "info": "Separate with commas. Google and screen readers read the first one."
+    },
+    {
+      "type": "text",
+      "id": "message",
+      "label": "Donation message under the headline",
+      "default": "100% of profits go to aid in Palestine."
+    },
+    {
+      "type": "text",
+      "id": "line",
+      "label": "Small line",
+      "default": "Palestine football jerseys for adults and kids."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Shop jerseys"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Button link"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "photo",
+      "name": "Photo",
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Jersey"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Photo",
+          "info": "Leave empty to use the photo that ships with the theme."
+        },
+        {
+          "type": "text",
+          "id": "asset",
+          "label": "Theme photo name",
+          "info": "Built-in photo, used when no photo is picked."
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Describe the photo"
+        }
+      ],
+      "limit": 2
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "TRG hero"
+    }
+  ]
+}
+{% endschema %}

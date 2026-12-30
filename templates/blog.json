@@ -1,0 +1,24 @@
+{
+  "sections": {
+    "blog": {
+      "type": "trg-blog",
+      "settings": {
+        "heading": "Palestine Stories & Impact",
+        "text": "<p>Explore Palestinian history, cultural symbols, solidarity, and the humanitarian impact your purchase helps support.</p>"
+      }
+    },
+    "band": {
+      "type": "trg-band",
+      "settings": {
+        "heading": "Wear it. Make a difference.",
+        "text": "<p>100% of profits from all jersey sales are donated to humanitarian aid for Palestinian families.</p>",
+        "link_text": "Shop jerseys",
+        "link": "/collections/palestine-charity-jerseys"
+      }
+    }
+  },
+  "order": [
+    "blog",
+    "band"
+  ]
+}
